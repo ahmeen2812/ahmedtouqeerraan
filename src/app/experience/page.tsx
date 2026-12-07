@@ -4,6 +4,8 @@ import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight, ArrowUpRight } from "lucide-react";
 import { readStore } from "@/lib/storage";
+import { buildWebPageSchema } from "@/lib/schema";
+import { JsonLd } from "@/components/chrome/JsonLd";
 import { PageShell } from "@/components/chrome/PageShell";
 import styles from "@/components/chrome/SharedPages.module.css";
 
@@ -22,6 +24,14 @@ export default async function ExperiencePage() {
 
   return (
     <PageShell store={store} surface="ivory">
+      <JsonLd
+        data={buildWebPageSchema(store, {
+          path: "/experience",
+          name: "Experience",
+          description:
+            "Professional engineering timeline of Ahmed Touqeer Raan — Addins Expert (2022–Present) and Founder & CEO of Brivya Solutions (2026).",
+        })}
+      />
       <section className={styles.pageHeader}>
         <div className="container">
           <span className="mono-label" style={{ color: "var(--muted-steel)" }}>

@@ -3,6 +3,8 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import { readStore } from "@/lib/storage";
+import { buildWebPageSchema } from "@/lib/schema";
+import { JsonLd } from "@/components/chrome/JsonLd";
 import { PageShell } from "@/components/chrome/PageShell";
 import styles from "@/components/chrome/SharedPages.module.css";
 
@@ -20,6 +22,14 @@ export default async function EducationPage() {
 
   return (
     <PageShell store={store} surface="ivory">
+      <JsonLd
+        data={buildWebPageSchema(store, {
+          path: "/education",
+          name: "Education",
+          description:
+            "Academic qualifications of Ahmed Touqeer Raan — ICS at Superior College Kot Momin (2022–2024) and ADP IT at Riphah International University (2024–2026).",
+        })}
+      />
       <section className={styles.pageHeader}>
         <div className="container">
           <span className="mono-label" style={{ color: "var(--muted-steel)" }}>

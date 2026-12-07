@@ -3,6 +3,8 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import { readStore } from "@/lib/storage";
+import { buildCollectionPageSchema } from "@/lib/schema";
+import { JsonLd } from "@/components/chrome/JsonLd";
 import { PageShell } from "@/components/chrome/PageShell";
 import styles from "@/components/chrome/SharedPages.module.css";
 
@@ -21,6 +23,18 @@ export default async function WritingPage() {
 
   return (
     <PageShell store={store} surface="ivory">
+      <JsonLd
+        data={buildCollectionPageSchema(store, {
+          path: "/writing",
+          name: "Technical Writing",
+          description:
+            "First-hand engineering articles by Ahmed Touqeer Raan covering full-stack SaaS architecture, Google Workspace add-ons, and AI automation systems.",
+          items: articles.map((a) => ({
+            name: a.title,
+            path: `/writing/${a.slug}`,
+          })),
+        })}
+      />
       <section className={styles.pageHeader}>
         <div className="container">
           <span className="mono-label" style={{ color: "var(--muted-steel)" }}>

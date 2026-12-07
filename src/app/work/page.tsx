@@ -1,6 +1,8 @@
 import React from "react";
 import type { Metadata } from "next";
 import { readStore } from "@/lib/storage";
+import { buildCollectionPageSchema } from "@/lib/schema";
+import { JsonLd } from "@/components/chrome/JsonLd";
 import { PageShell } from "@/components/chrome/PageShell";
 import { WorkArchiveClient } from "@/components/work/WorkArchiveClient";
 import styles from "@/components/chrome/SharedPages.module.css";
@@ -21,9 +23,22 @@ export default async function WorkPage({
 }) {
   const store = await readStore();
   const params = await searchParams;
+  const publishedProjects = store.projects.filter((p) => p.status !== "draft");
 
   return (
     <PageShell store={store} surface="ivory">
+      <JsonLd
+        data={buildCollectionPageSchema(store, {
+          path: "/work",
+          name: "Work Archive",
+          description:
+            "Complete software engineering, AI automation, cloud infrastructure, Google Workspace add-ons, and growth marketing archive by Ahmed Touqeer Raan.",
+          items: publishedProjects.map((p) => ({
+            name: p.title,
+            path: `/work/${p.slug}`,
+          })),
+        })}
+      />
       <section className={styles.pageHeader}>
         <div className="container">
           <span className="mono-label" style={{ color: "var(--muted-steel)" }}>

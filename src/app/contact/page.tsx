@@ -1,6 +1,8 @@
 import React from "react";
 import type { Metadata } from "next";
 import { readStore } from "@/lib/storage";
+import { buildWebPageSchema } from "@/lib/schema";
+import { JsonLd } from "@/components/chrome/JsonLd";
 import { PageShell } from "@/components/chrome/PageShell";
 import { ContactFormClient } from "@/components/contact/ContactFormClient";
 import styles from "@/components/chrome/SharedPages.module.css";
@@ -19,6 +21,15 @@ export default async function ContactPage() {
 
   return (
     <PageShell store={store} surface="ivory">
+      <JsonLd
+        data={buildWebPageSchema(store, {
+          type: "ContactPage",
+          path: "/contact",
+          name: "Contact",
+          description:
+            "Contact Ahmed Touqeer Raan directly for software engineering, SaaS builds, AI automation, Google Workspace add-ons, or Brivya Solutions inquiries.",
+        })}
+      />
       <section className={styles.pageHeader}>
         <div className="container">
           <span className="mono-label" style={{ color: "var(--muted-steel)" }}>

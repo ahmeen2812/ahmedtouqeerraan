@@ -262,8 +262,10 @@ export function SiteFooter({
         <span className="mono-label">
           © {new Date().getFullYear()} {fullName}. All rights reserved.
         </span>
-        <span className="mono-label" style={{ color: "var(--muted-steel)" }}>
-          ahmedtouqeerraan.website
+        <span className="mono-label" style={{ color: "var(--muted-steel)", display: "flex", gap: 16, flexWrap: "wrap" }}>
+          <Link href="/llms.txt">LLMs.txt</Link>
+          <Link href="/sitemap.xml">Sitemap</Link>
+          <span>ahmedtouqeerraan.website</span>
         </span>
       </div>
     </footer>

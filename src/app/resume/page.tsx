@@ -4,6 +4,8 @@ import Image from "next/image";
 import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
 import { readStore } from "@/lib/storage";
+import { buildProfilePageGraph } from "@/lib/schema";
+import { JsonLd } from "@/components/chrome/JsonLd";
 import { PageShell } from "@/components/chrome/PageShell";
 import { PrintResumeButton } from "@/components/chrome/PrintResumeButton";
 import styles from "@/components/chrome/SharedPages.module.css";
@@ -65,6 +67,7 @@ export default async function ResumePage() {
 
   return (
     <PageShell store={store} surface="ivory">
+      <JsonLd data={buildProfilePageGraph(store, "/resume", "Executive Résumé")} />
       <section className={styles.pageHeader}>
         <div
           className="container"

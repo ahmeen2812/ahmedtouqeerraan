@@ -40,6 +40,24 @@ export async function generateMetadata(): Promise<Metadata> {
       template: `%s · ${store.settings.fullName}`,
     },
     description: store.settings.bioShort,
+    applicationName: store.settings.fullName,
+    authors: [{ name: store.settings.fullName, url: SITE_URL }],
+    creator: store.settings.fullName,
+    publisher: store.settings.companyName,
+    category: "Technology",
+    keywords: [
+      store.settings.fullName,
+      "Ahmed Touqeer",
+      "Ahmed Touqeer Raan Pakistan",
+      "Brivya Solutions",
+      "Founder & CEO Brivya Solutions",
+      "Addins Expert",
+      "Full-Stack Software Engineer",
+      "AI Systems Engineer",
+      "Google Workspace Add-ons Developer",
+      "Next.js TypeScript Developer",
+      "Sargodha Punjab Pakistan",
+    ],
     manifest: "/site.webmanifest",
     icons: {
       icon: [
@@ -52,28 +70,55 @@ export async function generateMetadata(): Promise<Metadata> {
     },
     alternates: {
       canonical: "/",
+      types: {
+        "text/plain": "/llms.txt",
+      },
     },
     robots: allowIndexing
-      ? { index: true, follow: true }
+      ? {
+          index: true,
+          follow: true,
+          nocache: false,
+          googleBot: {
+            index: true,
+            follow: true,
+            "max-video-preview": -1,
+            "max-image-preview": "large",
+            "max-snippet": -1,
+          },
+        }
       : { index: false, follow: false },
     openGraph: {
-      type: "website",
+      type: "profile",
+      firstName: "Ahmed Touqeer",
+      lastName: "Raan",
+      username: "ahmeen2812",
+      locale: "en_US",
       url: SITE_URL,
       siteName: store.settings.fullName,
-      title: `${store.settings.fullName} — Architecture of an Engineer`,
+      title: `${store.settings.fullName} — Founder & CEO of ${store.settings.companyName} | Software Engineer`,
       description: store.settings.bioShort,
       images: [
         {
           url: "/images/portrait/portrait-wide.webp",
           width: 1600,
           height: 900,
+          type: "image/webp",
           alt: `${store.settings.fullName} — Studio Portrait`,
+        },
+        {
+          url: "/images/portrait/portrait-square.webp",
+          width: 1200,
+          height: 1200,
+          type: "image/webp",
+          alt: `${store.settings.fullName} — Founder & CEO of ${store.settings.companyName}`,
         },
       ],
     },
     twitter: {
       card: "summary_large_image",
       creator: "@ahmedtouqeerr",
+      site: "@ahmedtouqeerr",
       title: `${store.settings.fullName} — Founder & CEO of ${store.settings.companyName}`,
       description: store.settings.bioShort,
       images: ["/images/portrait/portrait-wide.webp"],

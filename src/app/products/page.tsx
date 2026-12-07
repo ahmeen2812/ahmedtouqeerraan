@@ -4,6 +4,8 @@ import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight, ArrowUpRight } from "lucide-react";
 import { readStore } from "@/lib/storage";
+import { buildCollectionPageSchema } from "@/lib/schema";
+import { JsonLd } from "@/components/chrome/JsonLd";
 import { PageShell } from "@/components/chrome/PageShell";
 import styles from "@/components/chrome/SharedPages.module.css";
 
@@ -22,6 +24,18 @@ export default async function ProductsPage() {
 
   return (
     <PageShell store={store} surface="ivory">
+      <JsonLd
+        data={buildCollectionPageSchema(store, {
+          path: "/products",
+          name: "Digital Products",
+          description:
+            "Six proprietary digital products architected by Ahmed Touqeer Raan and Brivya Solutions.",
+          items: products.map((p) => ({
+            name: p.title,
+            path: `/products/${p.slug}`,
+          })),
+        })}
+      />
       <section className={styles.pageHeader}>
         <div className="container">
           <span className="mono-label" style={{ color: "var(--muted-steel)" }}>

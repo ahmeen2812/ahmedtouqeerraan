@@ -3,6 +3,8 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import { readStore } from "@/lib/storage";
+import { buildWebPageSchema } from "@/lib/schema";
+import { JsonLd } from "@/components/chrome/JsonLd";
 import { PageShell } from "@/components/chrome/PageShell";
 import styles from "@/components/chrome/SharedPages.module.css";
 
@@ -63,6 +65,14 @@ export default async function ExpertisePage() {
 
   return (
     <PageShell store={store} surface="ivory">
+      <JsonLd
+        data={buildWebPageSchema(store, {
+          path: "/expertise",
+          name: "Technical Expertise",
+          description:
+            "Full-stack web engineering, AI agents & automation, Google Workspace add-ons, cloud infrastructure, and performance marketing capabilities.",
+        })}
+      />
       <section className={styles.pageHeader}>
         <div className="container">
           <span className="mono-label" style={{ color: "var(--muted-steel)" }}>

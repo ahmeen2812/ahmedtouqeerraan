@@ -2,6 +2,8 @@ import React from "react";
 import type { Metadata } from "next";
 import { ArrowUpRight } from "lucide-react";
 import { readStore } from "@/lib/storage";
+import { buildProfilePageGraph } from "@/lib/schema";
+import { JsonLd } from "@/components/chrome/JsonLd";
 import { PageShell } from "@/components/chrome/PageShell";
 import styles from "@/components/chrome/SharedPages.module.css";
 
@@ -20,6 +22,7 @@ export default async function ProfilesPage() {
 
   return (
     <PageShell store={store} surface="dark">
+      <JsonLd data={buildProfilePageGraph(store, "/profiles", "Official Profiles")} />
       <section className={styles.pageHeaderDark}>
         <div className="container">
           <span className="mono-label" style={{ color: "var(--muted-steel)" }}>
