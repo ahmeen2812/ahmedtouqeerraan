@@ -103,6 +103,19 @@ export default async function BrivyaCompanyPage() {
               </div>
               <div className={styles.hairlineRowDark}>
                 <span className="mono-label" style={{ color: "var(--muted-steel)" }}>
+                  Leadership Profile
+                </span>
+                <a
+                  href="https://www.brivyasols.live/leadership/ahmed-touqeer-raan"
+                  target="_blank"
+                  rel="noreferrer"
+                  className="arch-link"
+                >
+                  brivyasols.live/leadership/ahmed-touqeer-raan
+                </a>
+              </div>
+              <div className={styles.hairlineRowDark}>
+                <span className="mono-label" style={{ color: "var(--muted-steel)" }}>
                   Product Suite
                 </span>
                 <span>{products.map((p) => p.title).join(" · ")}</span>

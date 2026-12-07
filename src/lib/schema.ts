@@ -1,4 +1,10 @@
-import { SITE_URL } from "@/lib/site-config";
+import {
+  BRIVYA_LEADERSHIP_URL,
+  BRIVYA_WEBSITE_URL,
+  SHARED_ORGANIZATION_ID,
+  SHARED_PERSON_ID,
+  SITE_URL,
+} from "@/lib/site-config";
 import type {
   BlogArticle,
   DigitalProduct,
@@ -9,21 +15,35 @@ import type {
 export function buildPersonSchema(store: PortfolioStore) {
   const { settings, profiles, education, products } = store;
   const sameAs = Array.from(
-    new Set([
-      ...profiles.filter((p) => p.visible && p.url).map((p) => p.url),
-      settings.companyUrl,
-      settings.employerUrl,
-    ].filter(Boolean))
+    new Set(
+      [
+        ...profiles.filter((p) => p.visible && p.url).map((p) => p.url),
+        settings.companyUrl || BRIVYA_WEBSITE_URL,
+        BRIVYA_LEADERSHIP_URL,
+        settings.employerUrl,
+      ].filter(Boolean)
+    )
   );
 
   return {
     "@type": "Person",
-    "@id": `${SITE_URL}/#person`,
+    "@id": SHARED_PERSON_ID,
+    identifier: "ahmed-touqeer-raan",
     name: settings.fullName,
-    givenName: "Ahmed Touqeer",
+    givenName: "Ahmed",
+    additionalName: "Touqeer",
     familyName: "Raan",
-    alternateName: ["Ahmed Touqeer", "Ahmed Raan", "Ahmed Touqeer Raan Pakistan"],
-    jobTitle: "Founder & CEO at Brivya Solutions | Full-Stack Software Engineer",
+    alternateName: [
+      "Ahmed Touqeer",
+      "Ahmed Raan",
+      "Touqeer Raan",
+      "ahmedtouqeerr",
+      "ahmedtouqeerraan",
+      "ahmeen2812",
+    ],
+    jobTitle: "Founder, CEO & Software Engineer",
+    disambiguatingDescription:
+      "Ahmed Touqeer Raan is the Founder, CEO & Software Engineer at Brivya Solutions (brivyasols.live) and Full-Stack Developer at Addins Expert, specializing in Next.js, TypeScript, SaaS architecture, AI agents, and Google Workspace Add-ons.",
     description: settings.bioShort,
     url: `${SITE_URL}/`,
     mainEntityOfPage: `${SITE_URL}/about`,
@@ -52,24 +72,36 @@ export function buildPersonSchema(store: PortfolioStore) {
       {
         "@type": "ImageObject",
         url: `${SITE_URL}/images/portrait/portrait-square.webp`,
-        caption: `${settings.fullName} — Founder & CEO of ${settings.companyName}`,
+        contentUrl: `${SITE_URL}/images/portrait/portrait-square.webp`,
+        width: 1200,
+        height: 1200,
+        caption: `${settings.fullName} — Founder, CEO & Software Engineer`,
       },
       {
         "@type": "ImageObject",
         url: `${SITE_URL}/images/portrait/portrait-4x3.webp`,
+        contentUrl: `${SITE_URL}/images/portrait/portrait-4x3.webp`,
+        width: 1200,
+        height: 900,
         caption: `${settings.fullName} — Studio Portrait`,
       },
       {
         "@type": "ImageObject",
         url: `${SITE_URL}/images/portrait/portrait-wide.webp`,
-        caption: `${settings.fullName} — Software Engineer`,
+        contentUrl: `${SITE_URL}/images/portrait/portrait-wide.webp`,
+        width: 1600,
+        height: 900,
+        caption: `${settings.fullName} — Founder & CEO of ${settings.companyName}`,
       },
     ],
     hasOccupation: [
       {
         "@type": "Occupation",
-        name: "Founder & Chief Executive Officer",
+        name: "Chief Executive Officer & Full-Stack Software Architect",
+        occupationalCategory: "11-1011.00",
         occupationLocation: { "@type": "Country", name: "Pakistan" },
+        skills:
+          "Full-Stack Development, Next.js, TypeScript, AI Agents, RAG, Business Automation, Google Workspace Add-ons, SaaS Architecture",
       },
       {
         "@type": "Occupation",
@@ -79,10 +111,7 @@ export function buildPersonSchema(store: PortfolioStore) {
     ],
     worksFor: [
       {
-        "@type": "Organization",
-        "@id": `${settings.companyUrl.replace(/\/+$/, "")}/#organization`,
-        name: settings.companyName,
-        url: settings.companyUrl,
+        "@id": SHARED_ORGANIZATION_ID,
       },
       {
         "@type": "Organization",
@@ -90,12 +119,11 @@ export function buildPersonSchema(store: PortfolioStore) {
         url: settings.employerUrl,
       },
     ],
+    affiliation: {
+      "@id": SHARED_ORGANIZATION_ID,
+    },
     founder: {
-      "@type": "Organization",
-      "@id": `${settings.companyUrl.replace(/\/+$/, "")}/#organization`,
-      name: settings.companyName,
-      url: settings.companyUrl,
-      foundingDate: "2026",
+      "@id": SHARED_ORGANIZATION_ID,
     },
     alumniOf: education.map((ed) => ({
       "@type": "EducationalOrganization",
@@ -115,19 +143,20 @@ export function buildPersonSchema(store: PortfolioStore) {
       },
     })),
     knowsAbout: [
-      "Full-Stack Web Engineering",
+      "Full-Stack Development",
       "Next.js",
       "TypeScript",
       "React",
       "Node.js",
       "Python FastAPI",
       "PostgreSQL & Supabase",
-      "AI Agents & Workflow Automation",
+      "LLM & RAG Systems",
+      "AI Agents & Business Automation",
       "Google Workspace Add-ons",
       "Google Apps Script",
+      "Microsoft Office Add-ins",
       "Cloud Infrastructure",
       "SaaS Product Architecture",
-      "Google Ads & Meta Ads Performance Marketing",
     ],
     makesOffer: products
       .filter((p) => p.status === "published")
@@ -148,12 +177,12 @@ export function buildOrganizationSchema(store: PortfolioStore) {
   const { settings } = store;
   return {
     "@type": "Organization",
-    "@id": `${settings.companyUrl.replace(/\/+$/, "")}/#organization`,
+    "@id": SHARED_ORGANIZATION_ID,
     name: settings.companyName,
-    url: settings.companyUrl,
+    url: settings.companyUrl || BRIVYA_WEBSITE_URL,
     foundingDate: "2026",
     founder: {
-      "@id": `${SITE_URL}/#person`,
+      "@id": SHARED_PERSON_ID,
     },
     location: {
       "@type": "Place",
@@ -185,23 +214,25 @@ export function buildHomepageGraph(store: PortfolioStore) {
         "@type": "WebSite",
         "@id": `${SITE_URL}/#website`,
         url: `${SITE_URL}/`,
-        name: `${store.settings.fullName} — Architecture of an Engineer`,
+        name: `${store.settings.fullName} | Founder, CEO & Software Engineer`,
         alternateName: store.settings.fullName,
-        description: store.settings.bioShort,
+        description:
+          "Ahmed Touqeer Raan is the Founder, CEO & Software Engineer at Brivya Solutions, building AI-powered software, SaaS products, full-stack applications and intelligent business automation systems.",
         inLanguage: "en",
-        publisher: { "@id": `${SITE_URL}/#person` },
+        publisher: { "@id": SHARED_PERSON_ID },
       },
       {
         "@type": ["WebPage", "ProfilePage"],
         "@id": `${SITE_URL}/#webpage`,
         url: `${SITE_URL}/`,
-        name: `${store.settings.fullName} — Founder & CEO of ${store.settings.companyName} | Software Engineer`,
-        description: store.settings.bioShort,
+        name: `${store.settings.fullName} | Founder, CEO & Software Engineer`,
+        description:
+          "Ahmed Touqeer Raan is the Founder, CEO & Software Engineer at Brivya Solutions, building AI-powered software, SaaS products, full-stack applications and intelligent business automation systems.",
         inLanguage: "en",
         dateModified: store.updatedAt,
         isPartOf: { "@id": `${SITE_URL}/#website` },
-        mainEntity: { "@id": `${SITE_URL}/#person` },
-        about: { "@id": `${SITE_URL}/#person` },
+        mainEntity: { "@id": SHARED_PERSON_ID },
+        about: { "@id": SHARED_PERSON_ID },
         primaryImageOfPage: {
           "@type": "ImageObject",
           url: `${SITE_URL}/images/portrait/portrait-wide.webp`,
@@ -243,7 +274,7 @@ export function buildProfilePageGraph(
         inLanguage: "en",
         dateModified: store.updatedAt,
         isPartOf: { "@id": `${SITE_URL}/#website` },
-        mainEntity: { "@id": `${SITE_URL}/#person` },
+        mainEntity: { "@id": SHARED_PERSON_ID },
       },
       buildPersonSchema(store),
       buildBreadcrumbSchema([
@@ -274,7 +305,7 @@ export function buildCollectionPageSchema(
         description: options.description,
         inLanguage: "en",
         isPartOf: { "@id": `${SITE_URL}/#website` },
-        author: { "@id": `${SITE_URL}/#person` },
+        author: { "@id": SHARED_PERSON_ID },
         mainEntity: {
           "@type": "ItemList",
           numberOfItems: options.items.length,
@@ -314,7 +345,7 @@ export function buildWebPageSchema(
         description: options.description,
         inLanguage: "en",
         isPartOf: { "@id": `${SITE_URL}/#website` },
-        about: { "@id": `${SITE_URL}/#person` },
+        about: { "@id": SHARED_PERSON_ID },
       },
       buildBreadcrumbSchema([
         { name: "Home", path: "/" },
@@ -336,10 +367,11 @@ export function buildProductSchema(product: DigitalProduct, store: PortfolioStor
         description: product.description,
         url: `${SITE_URL}/products/${product.slug}`,
         image: `${SITE_URL}${product.showcaseImage}`,
-        creator: { "@id": `${SITE_URL}/#person` },
-        author: { "@id": `${SITE_URL}/#person` },
-        publisher: buildOrganizationSchema(store),
+        creator: { "@id": SHARED_PERSON_ID },
+        author: { "@id": SHARED_PERSON_ID },
+        publisher: { "@id": SHARED_ORGANIZATION_ID },
       },
+      buildOrganizationSchema(store),
       buildBreadcrumbSchema([
         { name: "Home", path: "/" },
         { name: "Products", path: "/products" },
@@ -361,8 +393,8 @@ export function buildProjectSchema(project: ProjectItem) {
         dateCreated: project.year,
         url: `${SITE_URL}/work/${project.slug}`,
         image: `${SITE_URL}${project.coverImage}`,
-        creator: { "@id": `${SITE_URL}/#person` },
-        author: { "@id": `${SITE_URL}/#person` },
+        creator: { "@id": SHARED_PERSON_ID },
+        author: { "@id": SHARED_PERSON_ID },
         keywords: project.stack.join(", "),
       },
       buildBreadcrumbSchema([
@@ -388,7 +420,7 @@ export function buildArticleSchema(article: BlogArticle, store: PortfolioStore) 
         mainEntityOfPage: `${SITE_URL}/writing/${article.slug}`,
         image: `${SITE_URL}${article.coverImage || "/images/portrait/portrait-wide.webp"}`,
         author: buildPersonSchema(store),
-        publisher: { "@id": `${SITE_URL}/#person` },
+        publisher: { "@id": SHARED_PERSON_ID },
         inLanguage: "en",
         keywords: article.tags.join(", "),
       },

@@ -1,8 +1,21 @@
 import type { CategoryMeta } from "@/types/portfolio";
 
-export const SITE_URL = (
-  process.env.NEXT_PUBLIC_SITE_URL || "https://ahmedtouqeerraan.website"
+const rawSiteUrl = (
+  process.env.NEXT_PUBLIC_SITE_URL || "https://www.ahmedtouqeerraan.website"
 ).replace(/\/+$/, "");
+
+export const SITE_URL = rawSiteUrl.replace(
+  "://ahmedtouqeerraan.website",
+  "://www.ahmedtouqeerraan.website"
+);
+
+export const BRIVYA_WEBSITE_URL = "https://www.brivyasols.live/";
+export const BRIVYA_LEADERSHIP_URL =
+  "https://www.brivyasols.live/leadership/ahmed-touqeer-raan";
+export const SHARED_PERSON_ID =
+  "https://www.brivyasols.live/#ahmed-toqeer-r";
+export const SHARED_ORGANIZATION_ID =
+  "https://www.brivyasols.live/#organization";
 
 export const CATEGORY_DEFINITIONS: CategoryMeta[] = [
   {

@@ -33,31 +33,21 @@ export async function generateMetadata(): Promise<Metadata> {
     process.env.ALLOW_SEARCH_INDEXING !== "false" &&
     store.settings.allowSearchIndexing;
 
+  const seoDescription =
+    "Ahmed Touqeer Raan is the Founder, CEO & Software Engineer at Brivya Solutions, building AI-powered software, SaaS products, full-stack applications and intelligent business automation systems.";
+
   return {
     metadataBase: new URL(SITE_URL),
     title: {
-      default: `${store.settings.fullName} — Founder & CEO of ${store.settings.companyName} | Software Engineer`,
+      default: `${store.settings.fullName} | Founder, CEO & Software Engineer`,
       template: `%s · ${store.settings.fullName}`,
     },
-    description: store.settings.bioShort,
+    description: seoDescription,
     applicationName: store.settings.fullName,
     authors: [{ name: store.settings.fullName, url: SITE_URL }],
     creator: store.settings.fullName,
-    publisher: store.settings.companyName,
+    publisher: store.settings.fullName,
     category: "Technology",
-    keywords: [
-      store.settings.fullName,
-      "Ahmed Touqeer",
-      "Ahmed Touqeer Raan Pakistan",
-      "Brivya Solutions",
-      "Founder & CEO Brivya Solutions",
-      "Addins Expert",
-      "Full-Stack Software Engineer",
-      "AI Systems Engineer",
-      "Google Workspace Add-ons Developer",
-      "Next.js TypeScript Developer",
-      "Sargodha Punjab Pakistan",
-    ],
     manifest: "/site.webmanifest",
     icons: {
       icon: [
@@ -90,28 +80,28 @@ export async function generateMetadata(): Promise<Metadata> {
       : { index: false, follow: false },
     openGraph: {
       type: "profile",
-      firstName: "Ahmed Touqeer",
+      firstName: "Ahmed",
       lastName: "Raan",
       username: "ahmeen2812",
       locale: "en_US",
       url: SITE_URL,
       siteName: store.settings.fullName,
-      title: `${store.settings.fullName} — Founder & CEO of ${store.settings.companyName} | Software Engineer`,
-      description: store.settings.bioShort,
+      title: `${store.settings.fullName} | Founder, CEO & Software Engineer`,
+      description: seoDescription,
       images: [
         {
           url: "/images/portrait/portrait-wide.webp",
           width: 1600,
           height: 900,
           type: "image/webp",
-          alt: `${store.settings.fullName} — Studio Portrait`,
+          alt: `${store.settings.fullName} — Founder, CEO & Software Engineer`,
         },
         {
           url: "/images/portrait/portrait-square.webp",
           width: 1200,
           height: 1200,
           type: "image/webp",
-          alt: `${store.settings.fullName} — Founder & CEO of ${store.settings.companyName}`,
+          alt: `${store.settings.fullName} — Studio Portrait`,
         },
       ],
     },
@@ -119,8 +109,8 @@ export async function generateMetadata(): Promise<Metadata> {
       card: "summary_large_image",
       creator: "@ahmedtouqeerr",
       site: "@ahmedtouqeerr",
-      title: `${store.settings.fullName} — Founder & CEO of ${store.settings.companyName}`,
-      description: store.settings.bioShort,
+      title: `${store.settings.fullName} | Founder, CEO & Software Engineer`,
+      description: seoDescription,
       images: ["/images/portrait/portrait-wide.webp"],
     },
   };

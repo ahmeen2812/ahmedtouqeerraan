@@ -1,5 +1,9 @@
 import { readStore } from "@/lib/storage";
-import { SITE_URL, CATEGORY_DEFINITIONS } from "@/lib/site-config";
+import {
+  BRIVYA_LEADERSHIP_URL,
+  SITE_URL,
+  CATEGORY_DEFINITIONS,
+} from "@/lib/site-config";
 
 export const dynamic = "force-dynamic";
 
@@ -69,6 +73,7 @@ export async function GET() {
     "",
     "## Verified External Profiles",
     `- [${settings.companyName}](${settings.companyUrl})`,
+    `- [${settings.companyName} CEO Leadership Profile](${BRIVYA_LEADERSHIP_URL})`,
     `- [${settings.employerName}](${settings.employerUrl})`,
     ...visibleProfiles.map((p) => `- [${p.platform} (${p.handle})](${p.url}): ${p.description}`),
     "",

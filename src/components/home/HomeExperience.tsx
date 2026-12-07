@@ -623,13 +623,13 @@ export function HomeExperience({ store }: HomeExperienceProps) {
             <h1 className={styles.heroName}>
               <span data-hero-name-scroll-left className={styles.heroNameLine}>
                 <span data-hero-name-intro-left className={styles.heroNameLine}>
-                  AHMED
+                  Ahmed
                 </span>
               </span>
               <span data-hero-name-scroll-right className={styles.heroNameLine}>
                 <span data-hero-name-intro-right className={styles.heroNameLine}>
-                  TOUQEER{" "}
-                  <em className={`editorial-serif ${styles.heroNameSerif}`}>RAAN</em>
+                  Touqeer{" "}
+                  <em className={`editorial-serif ${styles.heroNameSerif}`}>Raan</em>
                 </span>
               </span>
             </h1>
@@ -1578,6 +1578,15 @@ export function HomeExperience({ store }: HomeExperienceProps) {
                 className="arch-link"
               >
                 <span>Visit brivyasols.live</span>
+                <ArrowUpRight size={15} />
+              </a>
+              <a
+                href="https://www.brivyasols.live/leadership/ahmed-touqeer-raan"
+                target="_blank"
+                rel="noreferrer"
+                className="arch-link"
+              >
+                <span>CEO Leadership Profile</span>
                 <ArrowUpRight size={15} />
               </a>
             </div>
