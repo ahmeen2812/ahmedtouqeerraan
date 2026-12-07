@@ -6,4 +6,4 @@ out/
 Thumbs.db
 data/cms-store.local.json
 tsconfig.tsbuildinfo
-projects/
+/projects/
