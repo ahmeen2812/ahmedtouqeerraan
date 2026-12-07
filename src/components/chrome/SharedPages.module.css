@@ -1,0 +1,238 @@
+.pageHeader {
+  padding: clamp(32px, 5vw, 64px) 0 40px;
+  border-bottom: 1px solid var(--hairline-light);
+}
+
+.pageHeaderDark {
+  padding: clamp(32px, 5vw, 64px) 0 40px;
+  border-bottom: 1px solid var(--hairline-dark);
+}
+
+.pageTitle {
+  font-size: clamp(34px, 5vw, 68px);
+  font-weight: 500;
+  letter-spacing: -0.03em;
+  line-height: 1.05;
+  margin: 14px 0 16px;
+}
+
+.pageLead {
+  margin: 0;
+  max-width: 64ch;
+  font-size: 17px;
+  line-height: 1.65;
+  color: var(--graphite);
+}
+
+.pageLeadDark {
+  margin: 0;
+  max-width: 64ch;
+  font-size: 17px;
+  line-height: 1.65;
+  color: var(--stone);
+}
+
+.sectionBlock {
+  padding: clamp(44px, 6vw, 76px) 0;
+}
+
+.twoCol {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 40px;
+  align-items: start;
+}
+
+@media (min-width: 900px) {
+  .twoCol {
+    grid-template-columns: 0.9fr 1.1fr;
+    gap: 56px;
+  }
+}
+
+.hairlineTable {
+  border-top: 1px solid var(--hairline-light);
+}
+
+.hairlineTableDark {
+  border-top: 1px solid var(--hairline-dark);
+}
+
+.hairlineRow {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 10px;
+  padding: 20px 0;
+  border-bottom: 1px solid var(--hairline-light);
+}
+
+@media (min-width: 760px) {
+  .hairlineRow {
+    grid-template-columns: 180px 1fr auto;
+    align-items: baseline;
+    gap: 24px;
+  }
+}
+
+.hairlineRowDark {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 10px;
+  padding: 20px 0;
+  border-bottom: 1px solid var(--hairline-dark);
+}
+
+@media (min-width: 760px) {
+  .hairlineRowDark {
+    grid-template-columns: 180px 1fr auto;
+    align-items: baseline;
+    gap: 24px;
+  }
+}
+
+.editorialGrid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 32px;
+}
+
+@media (min-width: 820px) {
+  .editorialGrid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 40px;
+  }
+}
+
+.projectEntry {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding-bottom: 24px;
+  border-bottom: 1px solid var(--hairline-light);
+}
+
+.projectThumb {
+  position: relative;
+  aspect-ratio: 16 / 10;
+  background: var(--stone);
+  border: 1px solid var(--hairline-light);
+  overflow: hidden;
+}
+
+.projectThumbImg {
+  object-fit: cover;
+  transition: transform 0.55s var(--ease-architectural);
+}
+
+.projectEntry:hover .projectThumbImg {
+  transform: scale(1.03);
+}
+
+.chipRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.chip {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  padding: 4px 10px;
+  border: 1px solid var(--hairline-light);
+}
+
+.chipDark {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  padding: 4px 10px;
+  border: 1px solid var(--hairline-dark);
+}
+
+.filterBar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 24px;
+}
+
+.filterBtn {
+  background: transparent;
+  border: 1px solid var(--hairline-light);
+  padding: 8px 14px;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.filterBtnActive {
+  background-color: var(--ink-black);
+  color: var(--warm-ivory);
+  border-color: var(--ink-black);
+}
+
+.searchInput {
+  width: 100%;
+  max-width: 420px;
+  background: transparent;
+  border: 0;
+  border-bottom: 1px solid var(--ink-black);
+  padding: 10px 0;
+  font-size: 15px;
+}
+
+.solidBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 20px;
+  background-color: var(--ink-black);
+  color: var(--warm-ivory);
+  border: 1px solid var(--ink-black);
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+.solidBtn:hover {
+  background: transparent;
+  color: var(--ink-black);
+}
+
+.solidBtnLight {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 20px;
+  background-color: var(--warm-ivory);
+  color: var(--ink-black);
+  border: 1px solid var(--warm-ivory);
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.solidBtnLight:hover {
+  background: transparent;
+  color: var(--warm-ivory);
+}
+
+.codeBlock {
+  background-color: var(--ink-black);
+  color: var(--warm-ivory);
+  padding: 20px;
+  border: 1px solid var(--hairline-dark);
+  overflow-x: auto;
+  font-family: var(--font-mono);
+  font-size: 13px;
+  line-height: 1.65;
+  margin: 18px 0;
+}
+

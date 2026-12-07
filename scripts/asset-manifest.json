@@ -1,0 +1,957 @@
+{
+  "products": {
+    "vaultpulse": {
+      "showcase": "/images/products/vaultpulse/vaultpulse-showcase.webp",
+      "screens": [
+        {
+          "file": "01-overview.webp",
+          "path": "/images/products/vaultpulse/01-overview.webp"
+        },
+        {
+          "file": "02-ai-token-usage.webp",
+          "path": "/images/products/vaultpulse/02-ai-token-usage.webp"
+        },
+        {
+          "file": "03-saas-licenses.webp",
+          "path": "/images/products/vaultpulse/03-saas-licenses.webp"
+        },
+        {
+          "file": "04-renewal-calendar.webp",
+          "path": "/images/products/vaultpulse/04-renewal-calendar.webp"
+        },
+        {
+          "file": "05-shadow-ai.webp",
+          "path": "/images/products/vaultpulse/05-shadow-ai.webp"
+        },
+        {
+          "file": "06-budget-alerts.webp",
+          "path": "/images/products/vaultpulse/06-budget-alerts.webp"
+        },
+        {
+          "file": "07-integrations-settings.webp",
+          "path": "/images/products/vaultpulse/07-integrations-settings.webp"
+        }
+      ]
+    },
+    "proofgrid": {
+      "showcase": "/images/products/proofgrid/proofgrid-showcase.webp",
+      "screens": [
+        {
+          "file": "01-compliance-radar.webp",
+          "path": "/images/products/proofgrid/01-compliance-radar.webp"
+        },
+        {
+          "file": "02-controls-matrix.webp",
+          "path": "/images/products/proofgrid/02-controls-matrix.webp"
+        },
+        {
+          "file": "03-rfp-autopilot.webp",
+          "path": "/images/products/proofgrid/03-rfp-autopilot.webp"
+        },
+        {
+          "file": "04-evidence-vault.webp",
+          "path": "/images/products/proofgrid/04-evidence-vault.webp"
+        },
+        {
+          "file": "05-trust-center.webp",
+          "path": "/images/products/proofgrid/05-trust-center.webp"
+        },
+        {
+          "file": "06-vendor-risk.webp",
+          "path": "/images/products/proofgrid/06-vendor-risk.webp"
+        },
+        {
+          "file": "07-policies-auditors.webp",
+          "path": "/images/products/proofgrid/07-policies-auditors.webp"
+        }
+      ]
+    },
+    "fieldflow": {
+      "showcase": "/images/products/fieldflow/fieldflow-showcase.webp",
+      "screens": [
+        {
+          "file": "01-dispatch-board.webp",
+          "path": "/images/products/fieldflow/01-dispatch-board.webp"
+        },
+        {
+          "file": "02-voice-quotes.webp",
+          "path": "/images/products/fieldflow/02-voice-quotes.webp"
+        },
+        {
+          "file": "03-active-jobs.webp",
+          "path": "/images/products/fieldflow/03-active-jobs.webp"
+        },
+        {
+          "file": "04-mobile-field-app.webp",
+          "path": "/images/products/fieldflow/04-mobile-field-app.webp"
+        },
+        {
+          "file": "05-invoices-payments.webp",
+          "path": "/images/products/fieldflow/05-invoices-payments.webp"
+        },
+        {
+          "file": "06-customers-properties.webp",
+          "path": "/images/products/fieldflow/06-customers-properties.webp"
+        },
+        {
+          "file": "07-crew-analytics.webp",
+          "path": "/images/products/fieldflow/07-crew-analytics.webp"
+        }
+      ]
+    },
+    "signaldock": {
+      "showcase": "/images/products/signaldock/signaldock-showcase.webp",
+      "screens": [
+        {
+          "file": "01-signal-home.webp",
+          "path": "/images/products/signaldock/01-signal-home.webp"
+        },
+        {
+          "file": "02-feature-requests.webp",
+          "path": "/images/products/signaldock/02-feature-requests.webp"
+        },
+        {
+          "file": "03-churn-radar.webp",
+          "path": "/images/products/signaldock/03-churn-radar.webp"
+        },
+        {
+          "file": "04-feedback-inbox.webp",
+          "path": "/images/products/signaldock/04-feedback-inbox.webp"
+        },
+        {
+          "file": "05-theme-deep-dive.webp",
+          "path": "/images/products/signaldock/05-theme-deep-dive.webp"
+        },
+        {
+          "file": "06-roadmap-changelog.webp",
+          "path": "/images/products/signaldock/06-roadmap-changelog.webp"
+        },
+        {
+          "file": "07-sources-routing.webp",
+          "path": "/images/products/signaldock/07-sources-routing.webp"
+        }
+      ]
+    },
+    "relaydesk": {
+      "showcase": "/images/products/relaydesk/relaydesk-showcase.webp",
+      "screens": [
+        {
+          "file": "01-client-overview.webp",
+          "path": "/images/products/relaydesk/01-client-overview.webp"
+        },
+        {
+          "file": "02-deliverables-approval.webp",
+          "path": "/images/products/relaydesk/02-deliverables-approval.webp"
+        },
+        {
+          "file": "03-async-updates.webp",
+          "path": "/images/products/relaydesk/03-async-updates.webp"
+        },
+        {
+          "file": "04-asset-library.webp",
+          "path": "/images/products/relaydesk/04-asset-library.webp"
+        },
+        {
+          "file": "05-retainer-hours.webp",
+          "path": "/images/products/relaydesk/05-retainer-hours.webp"
+        },
+        {
+          "file": "06-invoices-billing.webp",
+          "path": "/images/products/relaydesk/06-invoices-billing.webp"
+        },
+        {
+          "file": "07-portal-branding.webp",
+          "path": "/images/products/relaydesk/07-portal-branding.webp"
+        }
+      ]
+    },
+    "voicebook-ai": {
+      "showcase": "/images/products/voicebook-ai/voicebook-ai-showcase.webp",
+      "screens": [
+        {
+          "file": "01-reception-live.webp",
+          "path": "/images/products/voicebook-ai/01-reception-live.webp"
+        },
+        {
+          "file": "02-call-transcripts.webp",
+          "path": "/images/products/voicebook-ai/02-call-transcripts.webp"
+        },
+        {
+          "file": "03-booking-calendar.webp",
+          "path": "/images/products/voicebook-ai/03-booking-calendar.webp"
+        },
+        {
+          "file": "04-missed-call-recovery.webp",
+          "path": "/images/products/voicebook-ai/04-missed-call-recovery.webp"
+        },
+        {
+          "file": "05-patient-directory.webp",
+          "path": "/images/products/voicebook-ai/05-patient-directory.webp"
+        },
+        {
+          "file": "06-agent-scripts.webp",
+          "path": "/images/products/voicebook-ai/06-agent-scripts.webp"
+        },
+        {
+          "file": "07-clinic-analytics.webp",
+          "path": "/images/products/voicebook-ai/07-clinic-analytics.webp"
+        }
+      ]
+    }
+  },
+  "categories": {
+    "web-development": {
+      "rootFiles": [],
+      "folders": {
+        "01_Boutique_Hotel_Website": {
+          "slug": "01-boutique-hotel-website",
+          "images": [
+            "/images/projects/web-development/01-boutique-hotel-website/01-01-homepage.webp",
+            "/images/projects/web-development/01-boutique-hotel-website/02-02-services-overview.webp",
+            "/images/projects/web-development/01-boutique-hotel-website/03-03-features-capabilities.webp",
+            "/images/projects/web-development/01-boutique-hotel-website/04-04-projects-portfolio.webp",
+            "/images/projects/web-development/01-boutique-hotel-website/05-05-about-contact.webp"
+          ]
+        },
+        "01_Ecommerce_Speed_Optimization": {
+          "slug": "01-ecommerce-speed-optimization",
+          "images": [
+            "/images/projects/web-development/01-ecommerce-speed-optimization/01-01-lighthouse-audit.webp",
+            "/images/projects/web-development/01-ecommerce-speed-optimization/02-02-core-web-vitals.webp"
+          ]
+        },
+        "02_Dental_Clinic_Website": {
+          "slug": "02-dental-clinic-website",
+          "images": [
+            "/images/projects/web-development/02-dental-clinic-website/01-01-homepage.webp",
+            "/images/projects/web-development/02-dental-clinic-website/02-02-services-overview.webp",
+            "/images/projects/web-development/02-dental-clinic-website/03-03-features-capabilities.webp",
+            "/images/projects/web-development/02-dental-clinic-website/04-04-projects-portfolio.webp",
+            "/images/projects/web-development/02-dental-clinic-website/05-05-about-contact.webp"
+          ]
+        },
+        "02_Fleet_Field_Service_Platform": {
+          "slug": "02-fleet-field-service-platform",
+          "images": [
+            "/images/projects/web-development/02-fleet-field-service-platform/01-01-homepage.webp",
+            "/images/projects/web-development/02-fleet-field-service-platform/02-02-services-overview.webp",
+            "/images/projects/web-development/02-fleet-field-service-platform/03-03-features-capabilities.webp",
+            "/images/projects/web-development/02-fleet-field-service-platform/04-04-projects-portfolio.webp",
+            "/images/projects/web-development/02-fleet-field-service-platform/05-05-about-contact.webp"
+          ]
+        },
+        "03_Home_Renovation_Website": {
+          "slug": "03-home-renovation-website",
+          "images": [
+            "/images/projects/web-development/03-home-renovation-website/01-01-homepage.webp",
+            "/images/projects/web-development/03-home-renovation-website/02-02-services-overview.webp",
+            "/images/projects/web-development/03-home-renovation-website/03-03-features-capabilities.webp",
+            "/images/projects/web-development/03-home-renovation-website/04-04-projects-portfolio.webp",
+            "/images/projects/web-development/03-home-renovation-website/05-05-about-contact.webp"
+          ]
+        },
+        "API booking dashboard": {
+          "slug": "api-booking-dashboard",
+          "images": [
+            "/images/projects/web-development/api-booking-dashboard/01-01-homepage.webp",
+            "/images/projects/web-development/api-booking-dashboard/02-02-services-overview.webp",
+            "/images/projects/web-development/api-booking-dashboard/03-03-features-capabilities.webp",
+            "/images/projects/web-development/api-booking-dashboard/04-04-projects-portfolio.webp",
+            "/images/projects/web-development/api-booking-dashboard/05-05-about-contact.webp"
+          ]
+        },
+        "college web": {
+          "slug": "college-web",
+          "images": [
+            "/images/projects/web-development/college-web/01-whatsapp-image-2026-11-27-at-10-01-11-pm-4.webp",
+            "/images/projects/web-development/college-web/02-whatsapp-image-2026-11-27-at-10-06-20-pm-1.webp",
+            "/images/projects/web-development/college-web/03-whatsapp-image-2026-11-27-at-10-06-20-pm.webp",
+            "/images/projects/web-development/college-web/04-whatsapp-image-2026-11-27-at-10-06-34-pm-1.webp",
+            "/images/projects/web-development/college-web/05-whatsapp-image-2026-11-27-at-10-06-34-pm.webp"
+          ]
+        },
+        "payment API": {
+          "slug": "payment-api",
+          "images": [
+            "/images/projects/web-development/payment-api/01-01-api-workspace.webp",
+            "/images/projects/web-development/payment-api/02-02-endpoint-explorer.webp",
+            "/images/projects/web-development/payment-api/03-03-auth-headers.webp",
+            "/images/projects/web-development/payment-api/04-04-webhook-config.webp",
+            "/images/projects/web-development/payment-api/05-05-api-logs.webp"
+          ]
+        },
+        "premium": {
+          "slug": "premium",
+          "images": [
+            "/images/projects/web-development/premium/01-01-hero-webgl-reveal.webp",
+            "/images/projects/web-development/premium/02-02-scroll-dolly-story.webp",
+            "/images/projects/web-development/premium/03-03-exploded-3d-anatomy.webp",
+            "/images/projects/web-development/premium/04-04-interactive-3d-configurator.webp",
+            "/images/projects/web-development/premium/05-05-cinematic-macro-chapter.webp",
+            "/images/projects/web-development/premium/06-06-engineering-specs-telemetry.webp",
+            "/images/projects/web-development/premium/07-07-reserve-finale-footer.webp"
+          ]
+        },
+        "premium (10)": {
+          "slug": "premium-10",
+          "images": [
+            "/images/projects/web-development/premium-10/01-01-hero-webgl-reveal.webp",
+            "/images/projects/web-development/premium-10/02-02-scroll-dolly-story.webp",
+            "/images/projects/web-development/premium-10/03-03-exploded-3d-anatomy.webp",
+            "/images/projects/web-development/premium-10/04-04-interactive-3d-configurator.webp",
+            "/images/projects/web-development/premium-10/05-05-cinematic-macro-chapter.webp",
+            "/images/projects/web-development/premium-10/06-06-engineering-specs-telemetry.webp",
+            "/images/projects/web-development/premium-10/07-07-reserve-finale-footer.webp"
+          ]
+        },
+        "premium (2)": {
+          "slug": "premium-2",
+          "images": [
+            "/images/projects/web-development/premium-2/01-01-hero-webgl-reveal.webp",
+            "/images/projects/web-development/premium-2/02-02-scroll-dolly-story.webp",
+            "/images/projects/web-development/premium-2/03-03-exploded-3d-anatomy.webp",
+            "/images/projects/web-development/premium-2/04-04-interactive-3d-configurator.webp",
+            "/images/projects/web-development/premium-2/05-05-cinematic-macro-chapter.webp",
+            "/images/projects/web-development/premium-2/06-06-engineering-specs-telemetry.webp",
+            "/images/projects/web-development/premium-2/07-07-reserve-finale-footer.webp"
+          ]
+        },
+        "premium (3)": {
+          "slug": "premium-3",
+          "images": [
+            "/images/projects/web-development/premium-3/01-01-hero-webgl-reveal.webp",
+            "/images/projects/web-development/premium-3/02-02-scroll-dolly-story.webp",
+            "/images/projects/web-development/premium-3/03-03-exploded-3d-anatomy.webp",
+            "/images/projects/web-development/premium-3/04-04-interactive-3d-configurator.webp",
+            "/images/projects/web-development/premium-3/05-05-cinematic-macro-chapter.webp",
+            "/images/projects/web-development/premium-3/06-06-engineering-specs-telemetry.webp",
+            "/images/projects/web-development/premium-3/07-07-reserve-finale-footer.webp"
+          ]
+        },
+        "premium (4)": {
+          "slug": "premium-4",
+          "images": [
+            "/images/projects/web-development/premium-4/01-01-hero-webgl-reveal.webp",
+            "/images/projects/web-development/premium-4/02-02-scroll-dolly-story.webp",
+            "/images/projects/web-development/premium-4/03-03-exploded-3d-anatomy.webp",
+            "/images/projects/web-development/premium-4/04-04-interactive-3d-configurator.webp",
+            "/images/projects/web-development/premium-4/05-05-cinematic-macro-chapter.webp",
+            "/images/projects/web-development/premium-4/06-06-engineering-specs-telemetry.webp",
+            "/images/projects/web-development/premium-4/07-07-reserve-finale-footer.webp"
+          ]
+        },
+        "premium (5)": {
+          "slug": "premium-5",
+          "images": [
+            "/images/projects/web-development/premium-5/01-01-hero-webgl-reveal.webp",
+            "/images/projects/web-development/premium-5/02-02-scroll-dolly-story.webp",
+            "/images/projects/web-development/premium-5/03-03-exploded-3d-anatomy.webp",
+            "/images/projects/web-development/premium-5/04-04-interactive-3d-configurator.webp",
+            "/images/projects/web-development/premium-5/05-05-cinematic-macro-chapter.webp",
+            "/images/projects/web-development/premium-5/06-06-engineering-specs-telemetry.webp",
+            "/images/projects/web-development/premium-5/07-07-reserve-finale-footer.webp"
+          ]
+        },
+        "premium (6)": {
+          "slug": "premium-6",
+          "images": [
+            "/images/projects/web-development/premium-6/01-01-hero-webgl-reveal.webp",
+            "/images/projects/web-development/premium-6/02-02-scroll-dolly-story.webp",
+            "/images/projects/web-development/premium-6/03-03-exploded-3d-anatomy.webp",
+            "/images/projects/web-development/premium-6/04-04-interactive-3d-configurator.webp",
+            "/images/projects/web-development/premium-6/05-05-cinematic-macro-chapter.webp",
+            "/images/projects/web-development/premium-6/06-06-engineering-specs-telemetry.webp",
+            "/images/projects/web-development/premium-6/07-07-reserve-finale-footer.webp"
+          ]
+        },
+        "premium (7)": {
+          "slug": "premium-7",
+          "images": [
+            "/images/projects/web-development/premium-7/01-01-hero-webgl-reveal.webp",
+            "/images/projects/web-development/premium-7/02-02-scroll-dolly-story.webp",
+            "/images/projects/web-development/premium-7/03-03-exploded-3d-anatomy.webp",
+            "/images/projects/web-development/premium-7/04-04-interactive-3d-configurator.webp",
+            "/images/projects/web-development/premium-7/05-05-cinematic-macro-chapter.webp",
+            "/images/projects/web-development/premium-7/06-06-engineering-specs-telemetry.webp",
+            "/images/projects/web-development/premium-7/07-07-reserve-finale-footer.webp"
+          ]
+        },
+        "premium (8)": {
+          "slug": "premium-8",
+          "images": [
+            "/images/projects/web-development/premium-8/01-01-hero-webgl-reveal.webp",
+            "/images/projects/web-development/premium-8/02-02-scroll-dolly-story.webp",
+            "/images/projects/web-development/premium-8/03-03-exploded-3d-anatomy.webp",
+            "/images/projects/web-development/premium-8/04-04-interactive-3d-configurator.webp",
+            "/images/projects/web-development/premium-8/05-05-cinematic-macro-chapter.webp",
+            "/images/projects/web-development/premium-8/06-06-engineering-specs-telemetry.webp",
+            "/images/projects/web-development/premium-8/07-07-reserve-finale-footer.webp"
+          ]
+        },
+        "premium (9)": {
+          "slug": "premium-9",
+          "images": [
+            "/images/projects/web-development/premium-9/01-01-hero-webgl-reveal.webp",
+            "/images/projects/web-development/premium-9/02-02-scroll-dolly-story.webp",
+            "/images/projects/web-development/premium-9/03-03-exploded-3d-anatomy.webp",
+            "/images/projects/web-development/premium-9/04-04-interactive-3d-configurator.webp",
+            "/images/projects/web-development/premium-9/05-05-cinematic-macro-chapter.webp",
+            "/images/projects/web-development/premium-9/06-06-engineering-specs-telemetry.webp",
+            "/images/projects/web-development/premium-9/07-07-reserve-finale-footer.webp"
+          ]
+        },
+        "premium e commerce": {
+          "slug": "premium-e-commerce",
+          "images": [
+            "/images/projects/web-development/premium-e-commerce/01-01-store-homepage.webp",
+            "/images/projects/web-development/premium-e-commerce/02-02-product-collection.webp",
+            "/images/projects/web-development/premium-e-commerce/03-03-product-detail.webp",
+            "/images/projects/web-development/premium-e-commerce/04-04-shopping-cart.webp",
+            "/images/projects/web-development/premium-e-commerce/05-05-checkout.webp"
+          ]
+        },
+        "premium e commerce (2)": {
+          "slug": "premium-e-commerce-2",
+          "images": [
+            "/images/projects/web-development/premium-e-commerce-2/01-01-store-homepage.webp",
+            "/images/projects/web-development/premium-e-commerce-2/02-02-product-collection.webp",
+            "/images/projects/web-development/premium-e-commerce-2/03-03-product-detail.webp",
+            "/images/projects/web-development/premium-e-commerce-2/04-04-shopping-cart.webp",
+            "/images/projects/web-development/premium-e-commerce-2/05-05-checkout.webp"
+          ]
+        },
+        "premium e commerce (3)": {
+          "slug": "premium-e-commerce-3",
+          "images": [
+            "/images/projects/web-development/premium-e-commerce-3/01-01-store-homepage.webp",
+            "/images/projects/web-development/premium-e-commerce-3/02-02-product-collection.webp",
+            "/images/projects/web-development/premium-e-commerce-3/03-03-product-detail.webp",
+            "/images/projects/web-development/premium-e-commerce-3/04-04-shopping-cart.webp",
+            "/images/projects/web-development/premium-e-commerce-3/05-05-checkout.webp"
+          ]
+        },
+        "realtime backend dashboards": {
+          "slug": "realtime-backend-dashboards",
+          "images": [
+            "/images/projects/web-development/realtime-backend-dashboards/01-01-stream-topology.webp",
+            "/images/projects/web-development/realtime-backend-dashboards/02-02-topics-queues.webp",
+            "/images/projects/web-development/realtime-backend-dashboards/03-03-schema-registry.webp",
+            "/images/projects/web-development/realtime-backend-dashboards/04-04-consumer-groups.webp",
+            "/images/projects/web-development/realtime-backend-dashboards/05-05-dead-letter-queue.webp"
+          ]
+        },
+        "realtime backend dashboards (2)": {
+          "slug": "realtime-backend-dashboards-2",
+          "images": [
+            "/images/projects/web-development/realtime-backend-dashboards-2/01-01-backend-services.webp",
+            "/images/projects/web-development/realtime-backend-dashboards-2/02-02-api-routes.webp",
+            "/images/projects/web-development/realtime-backend-dashboards-2/03-03-auth-rbac.webp",
+            "/images/projects/web-development/realtime-backend-dashboards-2/04-04-job-queues.webp",
+            "/images/projects/web-development/realtime-backend-dashboards-2/05-05-service-logs.webp"
+          ]
+        },
+        "web1": {
+          "slug": "web1",
+          "images": [
+            "/images/projects/web-development/web1/01-whatsapp-image-2026-11-27-at-10-19-05-pm.webp",
+            "/images/projects/web-development/web1/02-whatsapp-image-2026-11-27-at-10-19-07-pm.webp",
+            "/images/projects/web-development/web1/03-whatsapp-image-2026-11-27-at-10-19-08-pm-1.webp",
+            "/images/projects/web-development/web1/04-whatsapp-image-2026-11-27-at-10-19-08-pm.webp",
+            "/images/projects/web-development/web1/05-whatsapp-image-2026-11-27-at-10-19-31-pm.webp",
+            "/images/projects/web-development/web1/06-whatsapp-image-2026-11-27-at-10-19-44-pm.webp"
+          ]
+        },
+        "web2": {
+          "slug": "web2",
+          "images": [
+            "/images/projects/web-development/web2/01-whatsapp-image-2026-11-27-at-10-11-22-pm-1.webp",
+            "/images/projects/web-development/web2/02-whatsapp-image-2026-11-27-at-10-11-22-pm.webp",
+            "/images/projects/web-development/web2/03-whatsapp-image-2026-11-27-at-10-11-43-pm.webp",
+            "/images/projects/web-development/web2/04-whatsapp-image-2026-11-27-at-10-11-44-pm-1.webp",
+            "/images/projects/web-development/web2/05-whatsapp-image-2026-11-27-at-10-11-44-pm.webp"
+          ]
+        },
+        "web5": {
+          "slug": "web5",
+          "images": [
+            "/images/projects/web-development/web5/01-whatsapp-image-2026-11-27-at-9-54-35-pm-1.webp",
+            "/images/projects/web-development/web5/02-whatsapp-image-2026-11-27-at-9-54-35-pm.webp",
+            "/images/projects/web-development/web5/03-whatsapp-image-2026-11-27-at-9-54-36-pm-1.webp",
+            "/images/projects/web-development/web5/04-whatsapp-image-2026-11-27-at-9-54-36-pm.webp"
+          ]
+        },
+        "wen4": {
+          "slug": "wen4",
+          "images": [
+            "/images/projects/web-development/wen4/01-whatsapp-image-2026-11-27-at-10-01-10-pm.webp",
+            "/images/projects/web-development/wen4/02-whatsapp-image-2026-11-27-at-10-01-11-pm-1.webp",
+            "/images/projects/web-development/wen4/03-whatsapp-image-2026-11-27-at-10-01-11-pm-2.webp",
+            "/images/projects/web-development/wen4/04-whatsapp-image-2026-11-27-at-10-01-11-pm-3.webp",
+            "/images/projects/web-development/wen4/05-whatsapp-image-2026-11-27-at-10-01-11-pm.webp"
+          ]
+        }
+      }
+    },
+    "ai-business-automation": {
+      "rootFiles": [],
+      "folders": {
+        "05_Helix_Digital_Health": {
+          "slug": "05-helix-digital-health",
+          "images": [
+            "/images/projects/ai-business-automation/05-helix-digital-health/01-01-clinic-homepage.webp",
+            "/images/projects/ai-business-automation/05-helix-digital-health/02-02-biomarker-patient-portal.webp",
+            "/images/projects/ai-business-automation/05-helix-digital-health/03-03-telehealth-care-plan.webp"
+          ]
+        },
+        "AI agents": {
+          "slug": "ai-agents",
+          "images": [
+            "/images/projects/ai-business-automation/ai-agents/01-01-pipeline-overview.webp",
+            "/images/projects/ai-business-automation/ai-agents/02-02-account-research-dossier.webp",
+            "/images/projects/ai-business-automation/ai-agents/03-03-playbooks-and-sequences.webp"
+          ]
+        },
+        "AI agents (2)": {
+          "slug": "ai-agents-2",
+          "images": [
+            "/images/projects/ai-business-automation/ai-agents-2/01-01-overview-dashboard.webp",
+            "/images/projects/ai-business-automation/ai-agents-2/02-02-live-agent-threads.webp",
+            "/images/projects/ai-business-automation/ai-agents-2/03-03-knowledge-and-guardrails.webp"
+          ]
+        },
+        "AI agents (3)": {
+          "slug": "ai-agents-3",
+          "images": [
+            "/images/projects/ai-business-automation/ai-agents-3/01-01-command-center.webp",
+            "/images/projects/ai-business-automation/ai-agents-3/02-02-incident-execution-trace.webp",
+            "/images/projects/ai-business-automation/ai-agents-3/03-03-integrations-and-permissions.webp"
+          ]
+        },
+        "AI assistances": {
+          "slug": "ai-assistances",
+          "images": [
+            "/images/projects/ai-business-automation/ai-assistances/01-01-live-chat-inbox.webp",
+            "/images/projects/ai-business-automation/ai-assistances/02-02-assistant-config.webp",
+            "/images/projects/ai-business-automation/ai-assistances/03-03-knowledge-base.webp",
+            "/images/projects/ai-business-automation/ai-assistances/04-04-human-handoff.webp",
+            "/images/projects/ai-business-automation/ai-assistances/05-05-chat-analytics.webp"
+          ]
+        },
+        "AI assistances (2)": {
+          "slug": "ai-assistances-2",
+          "images": [
+            "/images/projects/ai-business-automation/ai-assistances-2/01-01-live-chat-inbox.webp",
+            "/images/projects/ai-business-automation/ai-assistances-2/02-02-assistant-config.webp",
+            "/images/projects/ai-business-automation/ai-assistances-2/03-03-knowledge-base.webp",
+            "/images/projects/ai-business-automation/ai-assistances-2/04-04-human-handoff.webp",
+            "/images/projects/ai-business-automation/ai-assistances-2/05-05-chat-analytics.webp"
+          ]
+        },
+        "AI assistances (3)": {
+          "slug": "ai-assistances-3",
+          "images": [
+            "/images/projects/ai-business-automation/ai-assistances-3/01-01-live-chat-inbox.webp",
+            "/images/projects/ai-business-automation/ai-assistances-3/02-02-assistant-config.webp",
+            "/images/projects/ai-business-automation/ai-assistances-3/03-03-knowledge-base.webp",
+            "/images/projects/ai-business-automation/ai-assistances-3/04-04-human-handoff.webp",
+            "/images/projects/ai-business-automation/ai-assistances-3/05-05-chat-analytics.webp"
+          ]
+        },
+        "bussiness apps": {
+          "slug": "bussiness-apps",
+          "images": [
+            "/images/projects/ai-business-automation/bussiness-apps/01-01-truck-dealer-homepage.webp",
+            "/images/projects/ai-business-automation/bussiness-apps/02-02-inventory-listings.webp",
+            "/images/projects/ai-business-automation/bussiness-apps/03-03-truck-detail-financing.webp",
+            "/images/projects/ai-business-automation/bussiness-apps/04-04-dealer-inventory-portal.webp"
+          ]
+        },
+        "bussiness apps (10)": {
+          "slug": "bussiness-apps-10",
+          "images": [
+            "/images/projects/ai-business-automation/bussiness-apps-10/01-01-hvac-homepage.webp",
+            "/images/projects/ai-business-automation/bussiness-apps-10/02-02-services-and-pricing.webp",
+            "/images/projects/ai-business-automation/bussiness-apps-10/03-03-booking-and-technician.webp",
+            "/images/projects/ai-business-automation/bussiness-apps-10/04-04-dispatch-ops-dashboard.webp"
+          ]
+        },
+        "bussiness apps (2)": {
+          "slug": "bussiness-apps-2",
+          "images": [
+            "/images/projects/ai-business-automation/bussiness-apps-2/01-01-rental-homepage.webp",
+            "/images/projects/ai-business-automation/bussiness-apps-2/02-02-fleet-listings.webp",
+            "/images/projects/ai-business-automation/bussiness-apps-2/03-03-booking-checkout.webp",
+            "/images/projects/ai-business-automation/bussiness-apps-2/04-04-fleet-operations-dashboard.webp"
+          ]
+        },
+        "bussiness apps (3)": {
+          "slug": "bussiness-apps-3",
+          "images": [
+            "/images/projects/ai-business-automation/bussiness-apps-3/01-01-solar-homepage.webp",
+            "/images/projects/ai-business-automation/bussiness-apps-3/02-02-solar-packages-pkr.webp",
+            "/images/projects/ai-business-automation/bussiness-apps-3/03-03-net-metering-calculator.webp",
+            "/images/projects/ai-business-automation/bussiness-apps-3/04-04-inverter-monitoring-portal.webp"
+          ]
+        },
+        "bussiness apps (4)": {
+          "slug": "bussiness-apps-4",
+          "images": [
+            "/images/projects/ai-business-automation/bussiness-apps-4/01-01-plumbing-homepage.webp",
+            "/images/projects/ai-business-automation/bussiness-apps-4/02-02-fixed-uk-rates.webp",
+            "/images/projects/ai-business-automation/bussiness-apps-4/03-03-boiler-quote-builder.webp",
+            "/images/projects/ai-business-automation/bussiness-apps-4/04-04-engineer-dispatch-board.webp"
+          ]
+        },
+        "bussiness apps (5)": {
+          "slug": "bussiness-apps-5",
+          "images": [
+            "/images/projects/ai-business-automation/bussiness-apps-5/01-01-clinic-homepage.webp",
+            "/images/projects/ai-business-automation/bussiness-apps-5/02-02-treatments-and-ppo-fees.webp",
+            "/images/projects/ai-business-automation/bussiness-apps-5/03-03-online-appointment-booking.webp",
+            "/images/projects/ai-business-automation/bussiness-apps-5/04-04-patient-portal.webp"
+          ]
+        },
+        "bussiness apps (6)": {
+          "slug": "bussiness-apps-6",
+          "images": [
+            "/images/projects/ai-business-automation/bussiness-apps-6/01-01-restaurant-homepage.webp",
+            "/images/projects/ai-business-automation/bussiness-apps-6/02-02-online-menu-and-cart.webp",
+            "/images/projects/ai-business-automation/bussiness-apps-6/03-03-table-reservation.webp",
+            "/images/projects/ai-business-automation/bussiness-apps-6/04-04-live-order-tracker.webp"
+          ]
+        },
+        "bussiness apps (7)": {
+          "slug": "bussiness-apps-7",
+          "images": [
+            "/images/projects/ai-business-automation/bussiness-apps-7/01-01-homepage-storefront.webp",
+            "/images/projects/ai-business-automation/bussiness-apps-7/02-02-category-catalog-filters.webp",
+            "/images/projects/ai-business-automation/bussiness-apps-7/03-03-product-detail-checkout.webp",
+            "/images/projects/ai-business-automation/bussiness-apps-7/04-04-customer-orders-tracker.webp"
+          ]
+        },
+        "bussiness apps (8)": {
+          "slug": "bussiness-apps-8",
+          "images": [
+            "/images/projects/ai-business-automation/bussiness-apps-8/01-01-property-homepage.webp",
+            "/images/projects/ai-business-automation/bussiness-apps-8/02-02-listings-search-results.webp",
+            "/images/projects/ai-business-automation/bussiness-apps-8/03-03-property-detail-view.webp",
+            "/images/projects/ai-business-automation/bussiness-apps-8/04-04-agent-crm-dashboard.webp"
+          ]
+        },
+        "bussiness apps (9)": {
+          "slug": "bussiness-apps-9",
+          "images": [
+            "/images/projects/ai-business-automation/bussiness-apps-9/01-01-visa-homepage.webp",
+            "/images/projects/ai-business-automation/bussiness-apps-9/02-02-visa-categories-fees.webp",
+            "/images/projects/ai-business-automation/bussiness-apps-9/03-03-eligibility-calculator.webp",
+            "/images/projects/ai-business-automation/bussiness-apps-9/04-04-applicant-case-portal.webp"
+          ]
+        },
+        "bussiness automations": {
+          "slug": "bussiness-automations",
+          "images": [
+            "/images/projects/ai-business-automation/bussiness-automations/01-01-visual-workflow-canvas.webp",
+            "/images/projects/ai-business-automation/bussiness-automations/02-02-execution-runs-history.webp",
+            "/images/projects/ai-business-automation/bussiness-automations/03-03-connectors-and-webhooks.webp",
+            "/images/projects/ai-business-automation/bussiness-automations/04-04-error-recovery-and-dlq.webp"
+          ]
+        },
+        "bussiness automations (2)": {
+          "slug": "bussiness-automations-2",
+          "images": [
+            "/images/projects/ai-business-automation/bussiness-automations-2/01-01-bot-fleet-overview.webp",
+            "/images/projects/ai-business-automation/bussiness-automations-2/02-02-work-queues-and-sla.webp",
+            "/images/projects/ai-business-automation/bussiness-automations-2/03-03-scheduled-triggers-calendar.webp",
+            "/images/projects/ai-business-automation/bussiness-automations-2/04-04-roi-and-compliance-audit.webp"
+          ]
+        },
+        "bussiness automations (3)": {
+          "slug": "bussiness-automations-3",
+          "images": [
+            "/images/projects/ai-business-automation/bussiness-automations-3/01-01-ap-command-overview.webp",
+            "/images/projects/ai-business-automation/bussiness-automations-3/02-02-ocr-three-way-match.webp",
+            "/images/projects/ai-business-automation/bussiness-automations-3/03-03-approval-routing-rules.webp",
+            "/images/projects/ai-business-automation/bussiness-automations-3/04-04-vendor-payments-and-erp.webp"
+          ]
+        },
+        "bussiness automations (4)": {
+          "slug": "bussiness-automations-4",
+          "images": [
+            "/images/projects/ai-business-automation/bussiness-automations-4/01-01-process-explorer-graph.webp",
+            "/images/projects/ai-business-automation/bussiness-automations-4/02-02-bottleneck-roi-tracker.webp",
+            "/images/projects/ai-business-automation/bussiness-automations-4/03-03-conformance-audit.webp",
+            "/images/projects/ai-business-automation/bussiness-automations-4/04-04-automated-action-flows.webp"
+          ]
+        },
+        "simple saas dashboards": {
+          "slug": "simple-saas-dashboards",
+          "images": [
+            "/images/projects/ai-business-automation/simple-saas-dashboards/01-01-hr-dashboard.webp",
+            "/images/projects/ai-business-automation/simple-saas-dashboards/02-02-employee-directory.webp",
+            "/images/projects/ai-business-automation/simple-saas-dashboards/03-03-onboarding-tracker.webp",
+            "/images/projects/ai-business-automation/simple-saas-dashboards/04-04-leave-attendance.webp",
+            "/images/projects/ai-business-automation/simple-saas-dashboards/05-05-payroll-overview.webp"
+          ]
+        },
+        "simple saas dashboards (2)": {
+          "slug": "simple-saas-dashboards-2",
+          "images": [
+            "/images/projects/ai-business-automation/simple-saas-dashboards-2/01-01-billing-dashboard.webp",
+            "/images/projects/ai-business-automation/simple-saas-dashboards-2/02-02-subscriptions-list.webp",
+            "/images/projects/ai-business-automation/simple-saas-dashboards-2/03-03-invoices-ledger.webp",
+            "/images/projects/ai-business-automation/simple-saas-dashboards-2/04-04-plans-catalog.webp",
+            "/images/projects/ai-business-automation/simple-saas-dashboards-2/05-05-billing-settings.webp"
+          ]
+        },
+        "simple saas dashboards (3)": {
+          "slug": "simple-saas-dashboards-3",
+          "images": [
+            "/images/projects/ai-business-automation/simple-saas-dashboards-3/01-01-cycle-dashboard.webp",
+            "/images/projects/ai-business-automation/simple-saas-dashboards-3/02-02-backlog-issues.webp",
+            "/images/projects/ai-business-automation/simple-saas-dashboards-3/03-03-project-timeline.webp",
+            "/images/projects/ai-business-automation/simple-saas-dashboards-3/04-04-team-workload.webp",
+            "/images/projects/ai-business-automation/simple-saas-dashboards-3/05-05-workspace-settings.webp"
+          ]
+        },
+        "whatsapp automations": {
+          "slug": "whatsapp-automations",
+          "images": [
+            "/images/projects/ai-business-automation/whatsapp-automations/01-01-whatsapp-inbox.webp",
+            "/images/projects/ai-business-automation/whatsapp-automations/02-02-email-campaign-builder.webp",
+            "/images/projects/ai-business-automation/whatsapp-automations/03-03-template-manager.webp",
+            "/images/projects/ai-business-automation/whatsapp-automations/04-04-automation-sequences.webp",
+            "/images/projects/ai-business-automation/whatsapp-automations/05-05-delivery-consent-analytics.webp"
+          ]
+        },
+        "whatsapp automations  (2)": {
+          "slug": "whatsapp-automations-2",
+          "images": [
+            "/images/projects/ai-business-automation/whatsapp-automations-2/01-01-whatsapp-inbox.webp",
+            "/images/projects/ai-business-automation/whatsapp-automations-2/02-02-email-campaign-builder.webp",
+            "/images/projects/ai-business-automation/whatsapp-automations-2/03-03-template-manager.webp",
+            "/images/projects/ai-business-automation/whatsapp-automations-2/04-04-automation-sequences.webp",
+            "/images/projects/ai-business-automation/whatsapp-automations-2/05-05-delivery-consent-analytics.webp"
+          ]
+        },
+        "whatsapp automations  (3)": {
+          "slug": "whatsapp-automations-3",
+          "images": [
+            "/images/projects/ai-business-automation/whatsapp-automations-3/01-01-whatsapp-inbox.webp",
+            "/images/projects/ai-business-automation/whatsapp-automations-3/02-02-email-campaign-builder.webp",
+            "/images/projects/ai-business-automation/whatsapp-automations-3/03-03-template-manager.webp",
+            "/images/projects/ai-business-automation/whatsapp-automations-3/04-04-automation-sequences.webp",
+            "/images/projects/ai-business-automation/whatsapp-automations-3/05-05-delivery-consent-analytics.webp"
+          ]
+        }
+      }
+    },
+    "cloud-technology-solutions": {
+      "rootFiles": [],
+      "folders": {
+        "01_CloudPulse_GCP_Console": {
+          "slug": "01-cloudpulse-gcp-console",
+          "images": [
+            "/images/projects/cloud-technology-solutions/01-cloudpulse-gcp-console/01-01-project-overview.webp",
+            "/images/projects/cloud-technology-solutions/01-cloudpulse-gcp-console/02-02-compute-engine-vms.webp",
+            "/images/projects/cloud-technology-solutions/01-cloudpulse-gcp-console/03-03-vpc-network-topology.webp",
+            "/images/projects/cloud-technology-solutions/01-cloudpulse-gcp-console/04-04-cloud-monitoring-metrics.webp",
+            "/images/projects/cloud-technology-solutions/01-cloudpulse-gcp-console/05-05-iam-security-admin.webp"
+          ]
+        },
+        "02_KubeVanguard_Cluster_Manager": {
+          "slug": "02-kubevanguard-cluster-manager",
+          "images": [
+            "/images/projects/cloud-technology-solutions/02-kubevanguard-cluster-manager/01-01-cluster-fleet-overview.webp",
+            "/images/projects/cloud-technology-solutions/02-kubevanguard-cluster-manager/02-02-workloads-pods.webp",
+            "/images/projects/cloud-technology-solutions/02-kubevanguard-cluster-manager/03-03-service-mesh-topology.webp",
+            "/images/projects/cloud-technology-solutions/02-kubevanguard-cluster-manager/04-04-helm-releases-catalog.webp",
+            "/images/projects/cloud-technology-solutions/02-kubevanguard-cluster-manager/05-05-node-autoscaling-logs.webp"
+          ]
+        },
+        "03_TerraGrid_IaC_Platform": {
+          "slug": "03-terragrid-iac-platform",
+          "images": [
+            "/images/projects/cloud-technology-solutions/03-terragrid-iac-platform/01-01-workspaces-overview.webp",
+            "/images/projects/cloud-technology-solutions/03-terragrid-iac-platform/02-02-plan-apply-run.webp",
+            "/images/projects/cloud-technology-solutions/03-terragrid-iac-platform/03-03-state-resource-graph.webp",
+            "/images/projects/cloud-technology-solutions/03-terragrid-iac-platform/04-04-private-module-registry.webp",
+            "/images/projects/cloud-technology-solutions/03-terragrid-iac-platform/05-05-opa-policy-guardrails.webp"
+          ]
+        },
+        "04_TracePulse_Cloud_Observability": {
+          "slug": "04-tracepulse-cloud-observability",
+          "images": [
+            "/images/projects/cloud-technology-solutions/04-tracepulse-cloud-observability/01-01-apm-service-health.webp",
+            "/images/projects/cloud-technology-solutions/04-tracepulse-cloud-observability/02-02-distributed-trace-waterfall.webp",
+            "/images/projects/cloud-technology-solutions/04-tracepulse-cloud-observability/03-03-log-explorer-analytics.webp",
+            "/images/projects/cloud-technology-solutions/04-tracepulse-cloud-observability/04-04-slo-error-budgets.webp",
+            "/images/projects/cloud-technology-solutions/04-tracepulse-cloud-observability/05-05-incident-alert-matrix.webp"
+          ]
+        },
+        "05_FinOpsLedger_Cloud_Cost": {
+          "slug": "05-finopsledger-cloud-cost",
+          "images": [
+            "/images/projects/cloud-technology-solutions/05-finopsledger-cloud-cost/01-01-executive-spend-overview.webp",
+            "/images/projects/cloud-technology-solutions/05-finopsledger-cloud-cost/02-02-service-cost-breakdown.webp",
+            "/images/projects/cloud-technology-solutions/05-finopsledger-cloud-cost/03-03-rightsizing-recommendations.webp",
+            "/images/projects/cloud-technology-solutions/05-finopsledger-cloud-cost/04-04-committed-use-discounts.webp",
+            "/images/projects/cloud-technology-solutions/05-finopsledger-cloud-cost/05-05-anomaly-budget-alerts.webp"
+          ]
+        },
+        "06_ArgoFlow_GitOps_CICD": {
+          "slug": "06-argoflow-gitops-cicd",
+          "images": [
+            "/images/projects/cloud-technology-solutions/06-argoflow-gitops-cicd/01-01-gitops-applications.webp",
+            "/images/projects/cloud-technology-solutions/06-argoflow-gitops-cicd/02-02-pipeline-dag-execution.webp",
+            "/images/projects/cloud-technology-solutions/06-argoflow-gitops-cicd/03-03-canary-progressive-delivery.webp",
+            "/images/projects/cloud-technology-solutions/06-argoflow-gitops-cicd/04-04-artifact-registry-security.webp",
+            "/images/projects/cloud-technology-solutions/06-argoflow-gitops-cicd/05-05-environments-release-history.webp"
+          ]
+        },
+        "07_EdgeScale_Serverless_API": {
+          "slug": "07-edgescale-serverless-api",
+          "images": [
+            "/images/projects/cloud-technology-solutions/07-edgescale-serverless-api/01-01-edge-network-overview.webp",
+            "/images/projects/cloud-technology-solutions/07-edgescale-serverless-api/02-02-cloud-run-services.webp",
+            "/images/projects/cloud-technology-solutions/07-edgescale-serverless-api/03-03-api-gateway-routes.webp",
+            "/images/projects/cloud-technology-solutions/07-edgescale-serverless-api/04-04-secrets-env-manager.webp",
+            "/images/projects/cloud-technology-solutions/07-edgescale-serverless-api/05-05-realtime-edge-analytics.webp"
+          ]
+        }
+      }
+    },
+    "google-addons-development": {
+      "rootFiles": [
+        "/images/projects/google-addons-development/001-screenshot-2026-01-25-014435.webp",
+        "/images/projects/google-addons-development/002-screenshot-2026-01-25-144155.webp",
+        "/images/projects/google-addons-development/003-screenshot-2026-01-27-023247.webp",
+        "/images/projects/google-addons-development/004-screenshot-2026-01-27-043631.webp",
+        "/images/projects/google-addons-development/005-screenshot-2026-01-27-160040.webp",
+        "/images/projects/google-addons-development/006-screenshot-2026-01-27-160843.webp",
+        "/images/projects/google-addons-development/007-screenshot-2026-01-27-170958.webp",
+        "/images/projects/google-addons-development/008-screenshot-2026-01-27-172240.webp",
+        "/images/projects/google-addons-development/009-screenshot-2026-01-27-172313.webp",
+        "/images/projects/google-addons-development/010-screenshot-2026-01-27-222627.webp",
+        "/images/projects/google-addons-development/011-screenshot-2026-01-28-174455.webp",
+        "/images/projects/google-addons-development/012-screenshot-2026-01-28-174537.webp",
+        "/images/projects/google-addons-development/013-screenshot-2026-01-29-131209.webp",
+        "/images/projects/google-addons-development/014-screenshot-2026-01-29-131255.webp",
+        "/images/projects/google-addons-development/015-screenshot-2026-01-29-131322.webp",
+        "/images/projects/google-addons-development/016-screenshot-2026-01-29-131428.webp",
+        "/images/projects/google-addons-development/017-screenshot-2026-01-29-131926.webp",
+        "/images/projects/google-addons-development/018-screenshot-2026-01-29-133014.webp",
+        "/images/projects/google-addons-development/019-screenshot-2026-01-29-133054.webp",
+        "/images/projects/google-addons-development/020-screenshot-2026-01-29-133128.webp",
+        "/images/projects/google-addons-development/021-screenshot-2026-01-29-230229.webp",
+        "/images/projects/google-addons-development/022-screenshot-2026-01-29-232719.webp",
+        "/images/projects/google-addons-development/023-screenshot-2026-01-30-013857.webp",
+        "/images/projects/google-addons-development/024-screenshot-2026-01-30-014404.webp",
+        "/images/projects/google-addons-development/025-screenshot-2026-01-30-030827.webp",
+        "/images/projects/google-addons-development/026-screenshot-2026-01-30-032051.webp",
+        "/images/projects/google-addons-development/027-screenshot-2026-01-30-032128.webp",
+        "/images/projects/google-addons-development/028-screenshot-2026-01-30-133450.webp",
+        "/images/projects/google-addons-development/029-screenshot-2026-01-30-133521.webp",
+        "/images/projects/google-addons-development/030-screenshot-2026-01-30-144322.webp",
+        "/images/projects/google-addons-development/031-screenshot-2026-01-30-144414.webp",
+        "/images/projects/google-addons-development/032-screenshot-2026-01-30-152526.webp",
+        "/images/projects/google-addons-development/033-screenshot-2026-01-30-152611.webp",
+        "/images/projects/google-addons-development/034-screenshot-2026-01-30-173031.webp",
+        "/images/projects/google-addons-development/035-screenshot-2026-01-30-173616.webp",
+        "/images/projects/google-addons-development/036-screenshot-2026-01-30-173640.webp",
+        "/images/projects/google-addons-development/037-screenshot-2026-01-30-214706.webp",
+        "/images/projects/google-addons-development/038-screenshot-2026-01-30-214806.webp",
+        "/images/projects/google-addons-development/039-screenshot-2026-01-30-222611.webp",
+        "/images/projects/google-addons-development/040-screenshot-2026-01-30-225015.webp",
+        "/images/projects/google-addons-development/041-screenshot-2026-01-31-154333.webp",
+        "/images/projects/google-addons-development/042-screenshot-2026-01-31-171915.webp",
+        "/images/projects/google-addons-development/043-screenshot-2026-01-31-211506.webp",
+        "/images/projects/google-addons-development/044-screenshot-2026-01-31-211623.webp",
+        "/images/projects/google-addons-development/045-screenshot-2026-01-31-211947.webp",
+        "/images/projects/google-addons-development/046-screenshot-2026-01-31-212602.webp",
+        "/images/projects/google-addons-development/047-screenshot-2026-01-31-213116.webp",
+        "/images/projects/google-addons-development/048-screenshot-2026-01-31-214230.webp",
+        "/images/projects/google-addons-development/049-screenshot-2026-01-31-221537.webp",
+        "/images/projects/google-addons-development/050-screenshot-2026-01-31-221608.webp",
+        "/images/projects/google-addons-development/051-screenshot-2026-01-31-224204.webp",
+        "/images/projects/google-addons-development/052-screenshot-2026-01-31-225653.webp",
+        "/images/projects/google-addons-development/053-screenshot-2026-02-01-115103.webp",
+        "/images/projects/google-addons-development/054-screenshot-2026-02-01-115144.webp",
+        "/images/projects/google-addons-development/055-screenshot-2026-02-01-115206.webp",
+        "/images/projects/google-addons-development/056-screenshot-2026-02-01-145828.webp",
+        "/images/projects/google-addons-development/057-screenshot-2026-02-01-150439.webp",
+        "/images/projects/google-addons-development/058-screenshot-2026-02-01-153644.webp",
+        "/images/projects/google-addons-development/059-screenshot-2026-02-01-164932.webp",
+        "/images/projects/google-addons-development/060-screenshot-2026-02-01-164954.webp",
+        "/images/projects/google-addons-development/061-screenshot-2026-02-01-170733.webp",
+        "/images/projects/google-addons-development/062-screenshot-2026-02-02-160347.webp",
+        "/images/projects/google-addons-development/063-screenshot-2026-02-02-160423.webp",
+        "/images/projects/google-addons-development/064-screenshot-2026-02-02-160443.webp",
+        "/images/projects/google-addons-development/065-screenshot-2026-02-02-160507.webp",
+        "/images/projects/google-addons-development/066-screenshot-2026-02-04-111904.webp",
+        "/images/projects/google-addons-development/067-screenshot-2026-02-04-111943.webp",
+        "/images/projects/google-addons-development/068-screenshot-2026-02-04-112059.webp",
+        "/images/projects/google-addons-development/069-screenshot-2026-02-04-164335.webp",
+        "/images/projects/google-addons-development/070-screenshot-2026-02-04-164356.webp",
+        "/images/projects/google-addons-development/071-screenshot-2026-02-04-164425.webp",
+        "/images/projects/google-addons-development/072-screenshot-2026-02-04-164518.webp",
+        "/images/projects/google-addons-development/073-screenshot-2026-02-04-223352.webp",
+        "/images/projects/google-addons-development/074-screenshot-2026-02-04-223431.webp",
+        "/images/projects/google-addons-development/075-screenshot-2026-02-05-105325.webp",
+        "/images/projects/google-addons-development/076-screenshot-2026-02-05-105850.webp",
+        "/images/projects/google-addons-development/077-screenshot-2026-02-05-105922.webp",
+        "/images/projects/google-addons-development/078-screenshot-2026-02-05-111950.webp",
+        "/images/projects/google-addons-development/079-screenshot-2026-02-05-112115.webp",
+        "/images/projects/google-addons-development/080-screenshot-2026-02-05-121720.webp",
+        "/images/projects/google-addons-development/081-screenshot-2026-02-05-121754.webp",
+        "/images/projects/google-addons-development/082-screenshot-2026-02-05-122011.webp"
+      ],
+      "folders": {}
+    },
+    "google-ads": {
+      "rootFiles": [
+        "/images/projects/google-ads/001-whatsapp-image-2026-11-13-at-9-11-42-pm.webp",
+        "/images/projects/google-ads/002-whatsapp-image-2026-11-13-at-9-13-51-pm.webp",
+        "/images/projects/google-ads/003-whatsapp-image-2026-11-13-at-9-18-06-pm.webp",
+        "/images/projects/google-ads/004-whatsapp-image-2026-11-13-at-9-18-59-pm.webp",
+        "/images/projects/google-ads/005-whatsapp-image-2026-11-13-at-9-19-40-pm.webp",
+        "/images/projects/google-ads/006-whatsapp-image-2026-11-13-at-9-20-15-pm.webp",
+        "/images/projects/google-ads/007-whatsapp-image-2026-11-13-at-9-21-22-pm.webp",
+        "/images/projects/google-ads/008-whatsapp-image-2026-11-13-at-9-21-57-pm.webp",
+        "/images/projects/google-ads/009-whatsapp-image-2026-11-13-at-9-22-29-pm.webp",
+        "/images/projects/google-ads/010-whatsapp-image-2026-11-13-at-9-22-56-pm.webp",
+        "/images/projects/google-ads/011-whatsapp-image-2026-11-28-at-6-41-36-pm.webp",
+        "/images/projects/google-ads/012-whatsapp-image-2026-11-28-at-6-41-37-pm-1.webp",
+        "/images/projects/google-ads/013-whatsapp-image-2026-11-28-at-6-41-37-pm-2.webp",
+        "/images/projects/google-ads/014-whatsapp-image-2026-11-28-at-6-41-37-pm.webp",
+        "/images/projects/google-ads/015-whatsapp-image-2026-11-28-at-6-41-38-pm-1.webp",
+        "/images/projects/google-ads/016-whatsapp-image-2026-11-28-at-6-41-38-pm.webp",
+        "/images/projects/google-ads/017-whatsapp-image-2026-11-28-at-6-41-39-pm-1.webp",
+        "/images/projects/google-ads/018-whatsapp-image-2026-11-28-at-6-41-39-pm.webp",
+        "/images/projects/google-ads/019-whatsapp-image-2026-11-28-at-6-41-40-pm-1.webp",
+        "/images/projects/google-ads/020-whatsapp-image-2026-11-28-at-6-41-40-pm.webp",
+        "/images/projects/google-ads/021-whatsapp-image-2026-11-28-at-6-41-41-pm-1.webp",
+        "/images/projects/google-ads/022-whatsapp-image-2026-11-28-at-6-41-41-pm.webp",
+        "/images/projects/google-ads/023-whatsapp-image-2026-11-28-at-6-41-42-pm-1.webp",
+        "/images/projects/google-ads/024-whatsapp-image-2026-11-28-at-6-41-42-pm-2.webp",
+        "/images/projects/google-ads/025-whatsapp-image-2026-11-28-at-6-41-42-pm.webp",
+        "/images/projects/google-ads/026-whatsapp-image-2026-11-28-at-6-41-43-pm-1.webp",
+        "/images/projects/google-ads/027-whatsapp-image-2026-11-28-at-6-41-43-pm.webp",
+        "/images/projects/google-ads/028-whatsapp-image-2026-11-28-at-6-41-44-pm-1.webp",
+        "/images/projects/google-ads/029-whatsapp-image-2026-11-28-at-6-41-44-pm-2.webp",
+        "/images/projects/google-ads/030-whatsapp-image-2026-11-28-at-6-41-44-pm.webp",
+        "/images/projects/google-ads/031-whatsapp-image-2026-11-28-at-6-41-45-pm.webp"
+      ],
+      "folders": {}
+    },
+    "meta-ads": {
+      "rootFiles": [
+        "/images/projects/meta-ads/001-2.webp",
+        "/images/projects/meta-ads/002-whatsapp-image-2026-11-28-at-7-01-00-pm.webp",
+        "/images/projects/meta-ads/003-whatsapp-image-2026-11-28-at-7-01-00-pm1.webp",
+        "/images/projects/meta-ads/004-whatsapp-image-2026-11-28-at-7-01-01-pm-1.webp",
+        "/images/projects/meta-ads/005-whatsapp-image-2026-11-28-at-7-01-01-pm.webp"
+      ],
+      "folders": {}
+    }
+  }
+}

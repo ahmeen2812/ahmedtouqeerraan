@@ -1,0 +1,211 @@
+.shell {
+  min-height: 100vh;
+  background-color: var(--ink-black);
+  color: var(--warm-ivory);
+}
+
+.loginWrap {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+
+.loginCard {
+  width: 100%;
+  max-width: 440px;
+  border: 1px solid var(--hairline-dark);
+  background-color: var(--ink-elevated);
+  padding: 36px;
+}
+
+.topBar {
+  border-bottom: 1px solid var(--hairline-dark);
+  background-color: var(--ink-elevated);
+  padding: 18px 0;
+  position: sticky;
+  top: 0;
+  z-index: 40;
+}
+
+.topBarInner {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+}
+
+.tabBar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 24px 0;
+}
+
+.tabBtn {
+  background: transparent;
+  color: var(--stone);
+  border: 1px solid var(--hairline-dark);
+  padding: 9px 15px;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.tabBtnActive {
+  background-color: var(--warm-ivory);
+  color: var(--ink-black);
+  border-color: var(--warm-ivory);
+}
+
+.workspaceGrid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 28px;
+  padding-bottom: 64px;
+}
+
+@media (min-width: 980px) {
+  .workspaceGrid {
+    grid-template-columns: 340px 1fr;
+    align-items: start;
+  }
+}
+
+.listPanel {
+  border: 1px solid var(--hairline-dark);
+  background-color: var(--ink-elevated);
+  max-height: 76vh;
+  overflow-y: auto;
+}
+
+.listItem {
+  width: 100%;
+  background: transparent;
+  border: 0;
+  border-bottom: 1px solid var(--hairline-dark);
+  padding: 14px 16px;
+  text-align: left;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.listItem:hover {
+  background: rgba(241, 239, 233, 0.04);
+}
+
+.listItemActive {
+  background: var(--warm-ivory);
+  color: var(--ink-black);
+}
+
+.listItemActive:hover {
+  background: var(--warm-ivory);
+}
+
+.editorPanel {
+  border: 1px solid var(--hairline-dark);
+  background-color: var(--ink-elevated);
+  padding: 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.input,
+.textarea,
+.select {
+  width: 100%;
+  background-color: var(--ink-black);
+  color: var(--warm-ivory);
+  border: 1px solid var(--hairline-dark);
+  padding: 10px 12px;
+  font-size: 14px;
+}
+
+.textarea {
+  resize: vertical;
+  line-height: 1.55;
+}
+
+.row2 {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 14px;
+}
+
+@media (min-width: 720px) {
+  .row2 {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.btnPrimary {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background-color: var(--warm-ivory);
+  color: var(--ink-black);
+  border: 1px solid var(--warm-ivory);
+  padding: 10px 16px;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.btnPrimary:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.btnGhost {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: transparent;
+  color: var(--warm-ivory);
+  border: 1px solid var(--hairline-dark);
+  padding: 10px 16px;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.btnDanger {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: transparent;
+  color: #fca5a5;
+  border: 1px solid rgba(252, 165, 165, 0.35);
+  padding: 9px 14px;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.statusBanner {
+  padding: 12px 16px;
+  border: 1px solid var(--hairline-dark);
+  background: var(--ink-black);
+  font-family: var(--font-mono);
+  font-size: 12px;
+}

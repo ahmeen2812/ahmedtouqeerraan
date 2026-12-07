@@ -1,0 +1,262 @@
+.header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 80;
+  transition: background-color 0.35s ease, border-color 0.35s ease, color 0.35s ease,
+    padding 0.35s ease, opacity 0.45s ease, transform 0.45s var(--ease-architectural);
+  padding: 20px 0;
+  border-bottom: 1px solid transparent;
+}
+
+.headerHidden {
+  opacity: 0;
+  pointer-events: none;
+  transform: translateY(-14px);
+}
+
+.headerScrolled {
+  padding: 13px 0;
+}
+
+.headerDark {
+  color: var(--warm-ivory);
+}
+
+.headerDark.headerScrolled {
+  background-color: rgba(17, 19, 21, 0.92);
+  border-bottom-color: var(--hairline-dark);
+}
+
+.headerIvory {
+  color: var(--ink-black);
+}
+
+.headerIvory.headerScrolled {
+  background-color: rgba(241, 239, 233, 0.94);
+  border-bottom-color: var(--hairline-light);
+}
+
+.headerInner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 14px;
+  font-weight: 500;
+  letter-spacing: -0.01em;
+}
+
+.brandMark {
+  width: 8px;
+  height: 8px;
+  background-color: currentColor;
+  display: inline-block;
+}
+
+.brandAvatar {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: center top;
+  border: 1px solid currentColor;
+  background-color: var(--warm-ivory);
+  flex-shrink: 0;
+}
+
+.brandText {
+  white-space: nowrap;
+}
+
+.desktopNav {
+  display: none;
+  align-items: center;
+  gap: 26px;
+}
+
+@media (min-width: 900px) {
+  .desktopNav {
+    display: flex;
+  }
+}
+
+.navLink {
+  font-size: 13px;
+  letter-spacing: 0.02em;
+  opacity: 0.74;
+  transition: opacity 0.25s ease;
+  position: relative;
+  padding: 4px 0;
+}
+
+.navLink:hover,
+.navLinkActive {
+  opacity: 1;
+}
+
+.navLinkActive::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 1px;
+  background: currentColor;
+}
+
+.headerActions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.brivyaPill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 13px;
+  border: 1px solid currentColor;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+.headerDark .brivyaPill:hover {
+  background-color: var(--warm-ivory);
+  color: var(--ink-black);
+}
+
+.headerIvory .brivyaPill:hover {
+  background-color: var(--ink-black);
+  color: var(--warm-ivory);
+}
+
+.mobileToggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: transparent;
+  border: 1px solid currentColor;
+  padding: 7px;
+  cursor: pointer;
+}
+
+@media (min-width: 900px) {
+  .mobileToggle {
+    display: none;
+  }
+}
+
+.mobileDrawer {
+  position: fixed;
+  inset: 0;
+  z-index: 75;
+  background-color: var(--ink-black);
+  color: var(--warm-ivory);
+  padding-top: 96px;
+  overflow-y: auto;
+}
+
+.mobileDrawerInner {
+  padding-bottom: 48px;
+}
+
+.mobileLinks {
+  display: flex;
+  flex-direction: column;
+}
+
+.mobileLink {
+  display: flex;
+  align-items: baseline;
+  gap: 20px;
+  padding: 16px 0;
+  border-bottom: 1px solid var(--hairline-dark);
+  font-size: 24px;
+  font-family: var(--font-serif);
+}
+
+.footer {
+  background-color: var(--ink-black);
+  color: var(--warm-ivory);
+  border-top: 1px solid var(--hairline-dark);
+  padding: 72px 0 36px;
+}
+
+.footerGrid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 48px;
+}
+
+@media (min-width: 900px) {
+  .footerGrid {
+    grid-template-columns: 1.2fr 1.8fr;
+    gap: 64px;
+  }
+}
+
+.footerName {
+  font-family: var(--font-serif);
+  font-size: clamp(32px, 4vw, 52px);
+  font-weight: 400;
+  line-height: 1.08;
+  margin: 12px 0 14px;
+}
+
+.footerMeta {
+  color: var(--muted-steel);
+  font-size: 14px;
+  max-width: 46ch;
+}
+
+.footerLinksCol {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 32px;
+}
+
+.footerHeading {
+  color: var(--muted-steel);
+  margin: 0 0 16px;
+}
+
+.footerList {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  font-size: 14px;
+}
+
+.footerList a {
+  opacity: 0.82;
+  transition: opacity 0.2s ease;
+}
+
+.footerList a:hover {
+  opacity: 1;
+}
+
+.footerBottom {
+  margin-top: 56px;
+  padding-top: 24px;
+  border-top: 1px solid var(--hairline-dark);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 16px;
+  opacity: 0.72;
+}
