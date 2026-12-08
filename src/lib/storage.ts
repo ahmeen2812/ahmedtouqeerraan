@@ -77,22 +77,25 @@ async function writeToSupabase(store: PortfolioStore): Promise<void> {
   }
 }
 
-async function readFromGitHub(): Promise<PortfolioStore | null> {
+async function readFromGitHub(revalidateSeconds?: number): Promise<PortfolioStore | null> {
   const token = process.env.GITHUB_TOKEN;
   const repo = process.env.GITHUB_REPO;
   const branch = process.env.GITHUB_BRANCH || "main";
   if (!token || !repo) return null;
 
   try {
+    const fetchOpts: RequestInit & { next?: { revalidate: number } } = {
+      headers: {
+        Authorization: `Bearer ${token}`,
+        Accept: "application/vnd.github.raw+json",
+      },
+      ...(typeof revalidateSeconds === "number"
+        ? { next: { revalidate: revalidateSeconds } }
+        : { cache: "no-store" }),
+    };
     const res = await fetch(
       `https://api.github.com/repos/${repo}/contents/src/data/seed.json?ref=${branch}`,
-      {
-        headers: {
-          Authorization: `Bearer ${token}`,
-          Accept: "application/vnd.github.raw+json",
-        },
-        cache: "no-store",
-      }
+      fetchOpts
     );
     if (!res.ok) return null;
     const raw = await res.text();
@@ -151,7 +154,9 @@ async function writeToGitHub(store: PortfolioStore): Promise<void> {
   }
 }
 
-export async function readStore(): Promise<PortfolioStore> {
+export async function readStore(options?: {
+  revalidateSeconds?: number;
+}): Promise<PortfolioStore> {
   const backend = detectStorageBackend();
 
   if (backend === "supabase") {
@@ -160,7 +165,7 @@ export async function readStore(): Promise<PortfolioStore> {
   }
 
   if (backend === "github") {
-    const remote = await readFromGitHub();
+    const remote = await readFromGitHub(options?.revalidateSeconds);
     if (remote) return remote;
   }
 
